@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-wine: #5c1f2b;
+  --color-wine-dark: #3d1420;
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: #f6f5f2;
+  color: #1c1c1c;
+}
