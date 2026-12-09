@@ -5,8 +5,9 @@ export const metadata: Metadata = { title: "Map of upstate New York wineries and
 
 export default function MapPage() {
   return (
-    <div className="mx-auto max-w-6xl px-6 py-10">
-      <h1 className="mb-6 text-3xl font-bold">The map</h1>
+    <div className="mx-auto max-w-6xl px-6 py-16">
+      <p className="eyebrow text-gold">Every place, one map</p>
+      <h1 className="mt-2 mb-8 font-display text-5xl font-semibold">The map</h1>
       <MapExplorer />
     </div>
   );

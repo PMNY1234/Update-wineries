@@ -1,12 +1,28 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-wine: #5c1f2b;
-  --color-wine-dark: #3d1420;
+  --color-cream: #faf6ef;
+  --color-paper: #fffdf9;
+  --color-ink: #1f1a17;
+  --color-muted: #6b625b;
+  --color-line: #e6ddd0;
+  --color-wine: #6b1f2e;
+  --color-wine-dark: #4a1420;
+  --color-vine: #2f4a3a;
+  --color-gold: #c4933a;
+  --color-lake: #2e5d7a;
   --font-sans: var(--font-inter);
+  --font-display: var(--font-fraunces);
 }
 
 body {
-  background: #f6f5f2;
-  color: #1c1c1c;
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
 }

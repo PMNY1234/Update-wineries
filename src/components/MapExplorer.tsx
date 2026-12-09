@@ -25,7 +25,7 @@ export default function MapExplorer() {
             type="button"
             aria-pressed={on.has(t)}
             onClick={() => toggle(t)}
-            className={`min-h-11 rounded-full border px-4 text-sm font-semibold ${on.has(t) ? "border-wine bg-wine text-white" : "border-stone-400 bg-white"}`}
+            className={`min-h-11 rounded-full border px-4 text-sm font-semibold ${on.has(t) ? "border-wine bg-wine text-white" : "border-line bg-paper hover:border-wine"}`}
           >
             {PLACE_TYPES[t]}
           </button>

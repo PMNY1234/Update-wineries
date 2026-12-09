@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Fraunces, Inter } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
+const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], axes: ["SOFT", "opsz"] });
 
 export const metadata: Metadata = {
   title: { default: "[SITE NAME]: Upstate New York wineries and the places around them", template: "%s | [SITE NAME]" },
@@ -13,38 +14,44 @@ export const metadata: Metadata = {
 const nav = [
   { href: "/#regions", label: "Regions" },
   { href: "/map", label: "Map" },
-  { href: "/#stories", label: "Lists and Stories" },
+  { href: "/#stories", label: "Stories" },
   { href: "/#collections", label: "Explore" },
   { href: "/#events", label: "Events" },
 ];
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${inter.variable} antialiased`}>
+    <html lang="en" className={`${inter.variable} ${fraunces.variable} antialiased`}>
       <body className="flex min-h-screen flex-col font-sans">
-        <header className="sticky top-0 z-[1000] border-b border-stone-300 bg-white">
-          <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-7 gap-y-3 px-6 py-3">
-            <Link href="/" className="flex-1 text-lg font-bold">[SITE NAME]</Link>
-            <nav aria-label="Main" className="flex flex-wrap gap-5 text-[15px]">
+        <header className="sticky top-0 z-[1000] border-b border-line/70 bg-cream/90 backdrop-blur">
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-8 gap-y-3 px-6 py-4">
+            <Link href="/" className="flex-1 font-display text-2xl font-semibold tracking-tight text-wine">[SITE NAME]</Link>
+            <nav aria-label="Main" className="flex flex-wrap gap-6 text-[15px] font-medium">
               {nav.map((n) => (
-                <Link key={n.href} href={n.href} className="hover:text-wine">{n.label}</Link>
+                <Link key={n.href} href={n.href} className="transition-colors hover:text-wine">{n.label}</Link>
               ))}
             </nav>
           </div>
         </header>
         <main className="flex-1">{children}</main>
-        <footer className="bg-stone-900 text-stone-300">
-          <div className="mx-auto flex max-w-6xl flex-wrap gap-x-16 gap-y-6 px-6 py-12 text-sm">
-            <div className="flex-1">
-              <p className="text-lg font-bold text-white">[SITE NAME]</p>
-              <p className="mt-2">A love letter to upstate New York wine country.</p>
+        <footer className="bg-ink text-stone-300">
+          <div className="mx-auto flex max-w-7xl flex-wrap gap-x-20 gap-y-8 px-6 py-16 text-sm">
+            <div className="flex-1 basis-64">
+              <p className="font-display text-2xl text-white">[SITE NAME]</p>
+              <p className="mt-3 max-w-xs leading-relaxed">A love letter to upstate New York wine country and everything around it.</p>
             </div>
             <div className="flex flex-col gap-2">
-              <strong className="text-white">For businesses</strong>
+              <strong className="mb-1 text-white">Explore</strong>
+              <Link href="/#regions">Regions</Link>
+              <Link href="/map">The map</Link>
+              <Link href="/#stories">Stories</Link>
+            </div>
+            <div className="flex flex-col gap-2">
+              <strong className="mb-1 text-white">For businesses</strong>
               <span>Claim your listing</span>
               <span>Advertise with us</span>
             </div>
-            <p className="basis-full text-stone-400">Please drink responsibly. Must be 21+.</p>
+            <p className="basis-full border-t border-white/10 pt-6 text-stone-400">Please drink responsibly. Must be 21+.</p>
           </div>
         </footer>
       </body>

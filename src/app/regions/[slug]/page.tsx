@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import PlaceMap from "@/components/PlaceMapLazy";
+import Photo from "@/components/Photo";
 import { REGIONS, getRegion } from "@/data/regions";
 import { placesInRegion } from "@/data/places";
 import { PLACE_TYPES } from "@/data/types";
@@ -22,21 +23,37 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
   const places = placesInRegion(slug);
 
   return (
-    <div className="mx-auto max-w-6xl px-6 py-12">
-      <h1 className="text-4xl font-bold">{region.name}</h1>
-      <p className="mt-2 text-lg text-stone-600">{region.tagline}</p>
-      <div className="mt-8">
-        <PlaceMap places={places} focus={region} />
+    <>
+      <section className="relative isolate flex h-[60vh] min-h-[420px] max-h-[620px] items-end overflow-hidden">
+        <div className="absolute inset-0 -z-10">
+          <Photo slot={region.slug} priority />
+        </div>
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+        <div className="mx-auto w-full max-w-7xl px-6 pt-28 pb-14 text-white">
+          <p className="eyebrow text-gold">Upstate New York</p>
+          <h1 className="mt-3 font-display text-5xl font-semibold md:text-7xl">{region.name}</h1>
+          <p className="mt-4 max-w-xl text-lg text-white/85">{region.tagline}</p>
+        </div>
+      </section>
+      <div className="mx-auto max-w-7xl px-6 py-16">
+        <div className="overflow-hidden rounded-2xl shadow-sm">
+          <PlaceMap places={places} focus={region} height={460} />
+        </div>
+        <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {places.map((p) => (
+            <li key={p.slug} className="overflow-hidden rounded-2xl bg-paper shadow-sm">
+              <div className="relative h-40">
+                <Photo slot={region.slug} sizes="400px" />
+              </div>
+              <div className="p-5">
+                <p className="eyebrow text-wine">{PLACE_TYPES[p.type]}</p>
+                <p className="mt-1 font-display text-xl font-semibold">{p.name}</p>
+                <p className="text-sm text-muted">{p.town}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
       </div>
-      <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {places.map((p) => (
-          <li key={p.slug} className="rounded-xl border border-stone-300 bg-white p-4">
-            <p className="text-xs font-semibold uppercase tracking-widest text-wine">{PLACE_TYPES[p.type]}</p>
-            <p className="mt-1 font-semibold">{p.name}</p>
-            <p className="text-sm text-stone-600">{p.town}</p>
-          </li>
-        ))}
-      </ul>
-    </div>
+    </>
   );
 }

@@ -1,50 +1,83 @@
 import RegionPicker from "@/components/RegionPicker";
-import { PLACE_TYPES } from "@/data/types";
+import Photo from "@/components/Photo";
 
-const collections = ["Lake views", "Dog-friendly", "Cider and mead", "Hidden gems", "Open all winter", "Haunted getaways"];
-const lists = ["[12 tasting rooms with a lake view]", "[9 dog-friendly wineries]", "[Best coffee before a tasting]", "[10 spots open all winter]", "[7 haunted upstate getaways]"];
+const stories = [
+  { slot: "southern-tier", tag: "Hidden gems", title: "[Story headline two]" },
+  { slot: "hudson-valley", tag: "Weekend", title: "[Story headline three]" },
+  { slot: "champlain-valley", tag: "Winter", title: "[Story headline four]" },
+];
+const lists = [
+  { slot: "finger-lakes", n: "12", title: "[Tasting rooms with a lake view]" },
+  { slot: "niagara", n: "9", title: "[Dog-friendly wineries]" },
+  { slot: "central-ny", n: "8", title: "[Best coffee before a tasting]" },
+  { slot: "champlain-valley", n: "10", title: "[Spots open all winter]" },
+  { slot: "southern-tier", n: "7", title: "[Haunted upstate getaways]" },
+];
+const collections = [
+  { title: "Lake views", note: "Wineries", color: "bg-lake" },
+  { title: "Cider and mead", note: "Cideries", color: "bg-gold" },
+  { title: "Breweries and pubs", note: "Beer", color: "bg-vine" },
+  { title: "Downtowns worth a stroll", note: "Towns", color: "bg-wine" },
+  { title: "Trails and waterfalls", note: "Hikes", color: "bg-vine" },
+  { title: "Haunted getaways", note: "After dark", color: "bg-ink" },
+];
 
-const Label = ({ children }: { children: React.ReactNode }) => (
-  <p className="text-xs font-semibold uppercase tracking-widest text-stone-500">{children}</p>
+const Eyebrow = ({ children, className = "text-gold" }: { children: React.ReactNode; className?: string }) => (
+  <p className={`eyebrow ${className}`}>{children}</p>
 );
 
 export default function Home() {
   return (
     <>
-      <section aria-label="Intro" className="relative flex min-h-[520px] items-center bg-stone-300">
-        {/* Hero photo or short video loop goes here */}
-        <div className="mx-auto w-full max-w-6xl px-6 py-12">
-          <div className="max-w-2xl rounded-xl bg-white/95 p-10">
-            <Label>Upstate New York wine country</Label>
-            <h1 className="mt-3 text-5xl leading-tight font-bold">[POWER HEADLINE]</h1>
-            <p className="mt-3 text-lg text-stone-700">[One-line subhead]</p>
-            <form action="/map" className="mt-6 flex flex-wrap gap-2">
-              <label htmlFor="q" className="sr-only">Search</label>
-              <input id="q" name="q" placeholder="Search wineries, towns, trails" className="min-h-12 flex-[1_1_260px] rounded-lg border border-stone-400 px-4" />
-              <button className="min-h-12 rounded-lg bg-wine px-6 font-semibold text-white hover:bg-wine-dark">Explore the map</button>
-            </form>
-          </div>
+      {/* Hero */}
+      <section aria-label="Intro" className="relative isolate flex h-[88vh] min-h-[600px] max-h-[860px] items-end overflow-hidden">
+        <div className="absolute inset-0 -z-10">
+          <Photo slot="hero" priority />
+        </div>
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/75 via-black/25 to-black/10" />
+        <div className="mx-auto w-full max-w-7xl px-6 pt-32 pb-20">
+          <Eyebrow className="text-gold">Upstate New York wine country</Eyebrow>
+          <h1 className="mt-4 max-w-4xl font-display text-5xl leading-[1.02] font-semibold text-white md:text-7xl">[POWER HEADLINE]</h1>
+          <p className="mt-6 max-w-xl text-lg text-white/85 md:text-xl">[One-line subhead]</p>
+          <form action="/map" className="mt-10 flex max-w-2xl flex-wrap gap-2 rounded-3xl sm:rounded-full bg-white/95 p-2 shadow-2xl">
+            <label htmlFor="q" className="sr-only">Search</label>
+            <input id="q" name="q" placeholder="Search wineries, towns, trails" className="min-h-12 flex-[1_1_220px] rounded-full bg-transparent px-5 outline-none placeholder:text-muted" />
+            <button className="min-h-12 rounded-full bg-wine px-7 font-semibold text-white transition-colors hover:bg-wine-dark">Explore the map</button>
+          </form>
         </div>
       </section>
 
-      <section id="regions" className="mx-auto max-w-6xl px-6 py-16">
+      {/* Regions */}
+      <section id="regions" className="mx-auto max-w-7xl scroll-mt-20 px-6 py-24">
         <RegionPicker />
       </section>
 
-      <section id="stories" className="border-y border-stone-300 bg-white">
-        <div className="mx-auto max-w-6xl px-6 py-16">
-          <Label>Fresh daily</Label>
-          <h2 className="mt-2 mb-6 text-3xl font-bold">Featured stories</h2>
-          <div className="grid gap-6 md:grid-cols-3">
-            <article className="md:col-span-2">
-              <div className="aspect-video rounded-xl bg-stone-300" />
-              <h3 className="mt-4 text-2xl font-bold">[Lead story headline]</h3>
+      {/* Stories */}
+      <section id="stories" className="scroll-mt-20 bg-paper">
+        <div className="mx-auto max-w-7xl px-6 py-24">
+          <Eyebrow>Fresh every day</Eyebrow>
+          <h2 className="mt-2 mb-10 font-display text-4xl font-semibold md:text-5xl">Featured stories</h2>
+          <div className="grid gap-8 lg:grid-cols-5">
+            <article className="group lg:col-span-3">
+              <div className="relative aspect-[16/10] overflow-hidden rounded-2xl">
+                <div className="absolute inset-0 transition-transform duration-700 group-hover:scale-105">
+                  <Photo slot="finger-lakes" sizes="(min-width: 1024px) 720px, 100vw" />
+                </div>
+                <span className="eyebrow absolute top-4 left-4 rounded-full bg-white/90 px-3 py-1.5 text-wine">The lead</span>
+              </div>
+              <h3 className="mt-5 font-display text-3xl leading-tight font-semibold group-hover:text-wine">[Lead story headline]</h3>
+              <p className="mt-2 text-muted">[Author] · [Date]</p>
             </article>
-            <div className="flex flex-col gap-4">
-              {[2, 3, 4].map((n) => (
-                <article key={n} className="flex gap-3">
-                  <div className="h-20 w-28 flex-none rounded-lg bg-stone-200" />
-                  <h3 className="font-semibold">[Story headline {n}]</h3>
+            <div className="flex flex-col gap-6 lg:col-span-2">
+              {stories.map((s) => (
+                <article key={s.title} className="group flex gap-5">
+                  <div className="relative h-28 w-36 flex-none overflow-hidden rounded-xl">
+                    <Photo slot={s.slot} sizes="144px" />
+                  </div>
+                  <div>
+                    <Eyebrow className="text-wine">{s.tag}</Eyebrow>
+                    <h3 className="mt-1 font-display text-xl leading-snug font-semibold group-hover:text-wine">{s.title}</h3>
+                  </div>
                 </article>
               ))}
             </div>
@@ -52,43 +85,66 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-6 py-16">
-        <Label>Built to share</Label>
-        <h2 className="mt-2 mb-6 text-3xl font-bold">Trending lists</h2>
-        <div className="flex gap-4 overflow-x-auto pb-2">
+      {/* Lists */}
+      <section className="py-24">
+        <div className="mx-auto max-w-7xl px-6">
+          <Eyebrow>Built to share</Eyebrow>
+          <h2 className="mt-2 mb-10 font-display text-4xl font-semibold md:text-5xl">Trending lists</h2>
+        </div>
+        <div className="mx-auto flex max-w-7xl snap-x gap-5 overflow-x-auto px-6 pb-4">
           {lists.map((l) => (
-            <div key={l} className="w-60 flex-none overflow-hidden rounded-xl border border-stone-300 bg-white">
-              <div className="h-36 bg-stone-300" />
-              <p className="p-4 font-semibold">{l}</p>
-            </div>
+            <article key={l.title} className="group relative aspect-[3/4] w-64 flex-none snap-start overflow-hidden rounded-2xl">
+              <div className="absolute inset-0 transition-transform duration-500 group-hover:scale-105">
+                <Photo slot={l.slot} sizes="256px" />
+              </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+              <div className="absolute inset-x-5 bottom-5 text-white">
+                <p className="font-display text-6xl leading-none font-semibold text-gold">{l.n}</p>
+                <h3 className="mt-2 font-display text-xl leading-snug font-semibold">{l.title}</h3>
+              </div>
+            </article>
           ))}
         </div>
       </section>
 
-      <section id="collections" className="border-y border-stone-300 bg-white">
-        <div className="mx-auto max-w-6xl px-6 py-16">
-          <h2 className="text-3xl font-bold">Explore by what you love</h2>
-          <p className="mt-2 mb-6 text-stone-600">Wineries plus {Object.values(PLACE_TYPES).slice(1).join(", ").toLowerCase()}.</p>
+      {/* Collections */}
+      <section id="collections" className="scroll-mt-20 bg-paper">
+        <div className="mx-auto max-w-7xl px-6 py-24">
+          <Eyebrow>More than wine</Eyebrow>
+          <h2 className="mt-2 font-display text-4xl font-semibold md:text-5xl">Explore by what you love</h2>
+          <p className="mt-4 mb-10 max-w-2xl text-lg text-muted">The wineries come first, but the region is the whole story: breweries, distilleries, pubs, coffee, downtowns, hikes and a few ghosts.</p>
           <div className="grid grid-cols-2 gap-4 md:grid-cols-3">
             {collections.map((c) => (
-              <div key={c} className="flex min-h-28 items-end rounded-xl bg-stone-200 p-4 font-semibold">{c}</div>
+              <a key={c.title} href="/map" className={`${c.color} group flex min-h-40 flex-col justify-between rounded-2xl p-6 text-white transition hover:-translate-y-1 hover:shadow-xl`}>
+                <span className="eyebrow text-white/70">{c.note}</span>
+                <span className="font-display text-2xl leading-tight font-semibold">{c.title}</span>
+              </a>
             ))}
           </div>
         </div>
       </section>
 
-      <section id="events" className="mx-auto max-w-6xl px-6 py-16">
-        <h2 className="mb-6 text-3xl font-bold">This weekend</h2>
-        <p className="text-stone-600">[Events filled by the AI pipeline, later submitted by businesses.]</p>
+      {/* Events */}
+      <section id="events" className="mx-auto max-w-7xl scroll-mt-20 px-6 py-24">
+        <Eyebrow>Coming up</Eyebrow>
+        <h2 className="mt-2 mb-6 font-display text-4xl font-semibold md:text-5xl">This weekend</h2>
+        <p className="text-muted">[Events are filled in by the AI pipeline, and later by the businesses themselves.]</p>
       </section>
 
-      <section aria-label="Newsletter" className="bg-wine text-white">
-        <div className="mx-auto max-w-2xl px-6 py-14 text-center">
-          <h2 className="text-3xl font-bold">[Newsletter name]</h2>
-          <form className="mt-5 flex flex-wrap justify-center gap-2">
+      {/* Newsletter */}
+      <section aria-label="Newsletter" className="relative isolate overflow-hidden">
+        <div className="absolute inset-0 -z-10">
+          <Photo slot="southern-tier" sizes="100vw" />
+        </div>
+        <div className="absolute inset-0 -z-10 bg-wine-dark/85" />
+        <div className="mx-auto max-w-2xl px-6 py-24 text-center text-white">
+          <Eyebrow>Every Thursday</Eyebrow>
+          <h2 className="mt-3 font-display text-4xl font-semibold md:text-5xl">[Newsletter name]</h2>
+          <p className="mt-4 text-white/80">[One line on what subscribers get each week.]</p>
+          <form className="mx-auto mt-8 flex max-w-md flex-wrap gap-2 rounded-3xl sm:rounded-full bg-white p-2">
             <label htmlFor="em" className="sr-only">Email</label>
-            <input id="em" type="email" placeholder="Your email" className="min-h-12 max-w-sm flex-[1_1_260px] rounded-lg bg-white px-4 text-stone-900" />
-            <button type="button" className="min-h-12 rounded-lg bg-white px-6 font-bold text-wine">Subscribe</button>
+            <input id="em" type="email" placeholder="Your email" className="min-h-12 flex-[1_1_200px] rounded-full bg-transparent px-5 text-ink outline-none" />
+            <button type="button" className="min-h-12 rounded-full bg-wine px-7 font-semibold text-white">Subscribe</button>
           </form>
         </div>
       </section>

@@ -21,3 +21,10 @@ npm run dev   # http://localhost:3000
 ```
 
 Built with Next.js, Tailwind CSS, and Leaflet with OpenStreetMap tiles.
+
+## Photos
+
+Every image spot is a named slot in `src/data/photos.ts` (hero, plus one per region).
+Until a photo is added, each slot shows an illustrated landscape. To add one:
+put the file in `public/images/`, set its `src` in `photos.ts` (for example `"/images/finger-lakes.jpg"`),
+and record the credit in `public/images/CREDITS.md`.
