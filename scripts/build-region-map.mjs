@@ -11,10 +11,9 @@ const topo = JSON.parse(readFileSync(new URL("../node_modules/us-atlas/counties-
 // Wine Country, which includes Steuben, Schuyler, Chemung and Tioga. Others are approximate.
 const REGION_COUNTIES = {
   niagara: ["Niagara", "Erie", "Orleans"],
-  "lake-erie": ["Chautauqua"],
+  "lake-erie": ["Chautauqua", "Cattaraugus", "Allegany"],
   "finger-lakes": ["Ontario", "Yates", "Seneca", "Schuyler", "Steuben", "Cayuga", "Tompkins", "Wayne", "Livingston", "Chemung", "Tioga"],
-  "southern-tier": ["Allegany", "Cattaraugus", "Broome"],
-  "central-ny": ["Onondaga", "Oswego", "Madison", "Oneida", "Cortland", "Chenango", "Otsego"],
+  "central-ny": ["Onondaga", "Oswego", "Madison", "Oneida", "Cortland", "Chenango", "Otsego", "Broome"],
   "thousand-islands": ["Jefferson", "St. Lawrence"],
   "champlain-valley": ["Clinton", "Essex"],
   "hudson-valley": ["Columbia", "Greene", "Dutchess", "Ulster", "Orange", "Putnam"],
@@ -22,7 +21,6 @@ const REGION_COUNTIES = {
 
 // Where a region is split or oddly shaped, place its label over these counties instead.
 const LABEL_COUNTIES = {
-  "southern-tier": ["Cattaraugus", "Allegany"],
   "hudson-valley": ["Ulster", "Dutchess"],
   "thousand-islands": ["St. Lawrence"],
 };

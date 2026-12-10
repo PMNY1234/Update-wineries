@@ -15,7 +15,7 @@ export const PHOTOS: Record<string, PhotoSlot> = {
   "thousand-islands": { alt: "Thousand Islands shoreline", palette: "lake" },
   "champlain-valley": { alt: "Champlain Valley at dawn", palette: "frost" },
   "central-ny": { alt: "Central New York farmland", palette: "harvest" },
-  "southern-tier": { alt: "Southern Tier hills", palette: "ember" },
+  "ember-hills": { alt: "Hills at dusk", palette: "ember" },
   // Lifestyle library (uploaded by Colleen; stock, license to confirm)
   "glass-on-post": { src: "/images/library/glass-on-post.jpg", alt: "A glass of white wine on a post beside the vines", palette: "forest" },
   "glass-sunset-hills": { src: "/images/library/glass-sunset-hills.jpg", alt: "A glass of rose raised against a sunset over the hills", palette: "dusk" },

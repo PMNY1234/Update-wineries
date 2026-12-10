@@ -9,12 +9,10 @@ export const REGION_COLORS: Record<string, string> = {
   "thousand-islands": "#3d7a80",
   "champlain-valley": "#4f7a4a",
   "central-ny": "#83557f",
-  "southern-tier": "#b0603a",
 };
 
 // Small nudges so labels sit clear of neighbors.
 const LABEL_NUDGE: Record<string, [number, number]> = {
-  "lake-erie": [4, 4],
   "finger-lakes": [4, -6],
   "champlain-valley": [2, 40],
 };
@@ -22,7 +20,6 @@ const LABEL_NUDGE: Record<string, [number, number]> = {
 const LABEL_LINES: Record<string, string[]> = {
   "champlain-valley": ["Champlain", "Valley"],
   "thousand-islands": ["Thousand", "Islands"],
-  "southern-tier": ["Southern", "Tier"],
   "hudson-valley": ["Hudson", "Valley"],
 };
 

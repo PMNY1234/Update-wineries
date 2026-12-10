@@ -28,7 +28,7 @@ export default function RegionPicker() {
     <div>
       <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="eyebrow text-gold">Eight regions, one love</p>
+          <p className="eyebrow text-gold">Seven regions, one love</p>
           <h2 className="mt-2 font-display text-4xl font-semibold md:text-5xl">Pick a region</h2>
         </div>
         <div role="group" aria-label="View regions as" className="flex rounded-full border border-wine/30 bg-paper p-1">

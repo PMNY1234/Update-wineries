@@ -10,7 +10,6 @@ export const REGIONS: Region[] = [
   { slug: "thousand-islands", name: "Thousand Islands", tagline: "[Tagline]", center: [44.25, -75.95], zoom: 10 },
   { slug: "champlain-valley", name: "Champlain Valley", tagline: "[Tagline]", center: [44.6, -73.5], zoom: 9 },
   { slug: "central-ny", name: "Central NY", tagline: "[Tagline]", center: [43.05, -75.6], zoom: 9 },
-  { slug: "southern-tier", name: "Southern Tier", tagline: "[Tagline]", center: [42.1, -76.6], zoom: 9 },
 ];
 
 export const getRegion = (slug: string) => REGIONS.find((r) => r.slug === slug);

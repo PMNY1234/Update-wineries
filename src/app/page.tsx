@@ -11,7 +11,7 @@ const lists = [
   { slot: "glass-on-post", n: "9", title: "[Dog-friendly wineries]" },
   { slot: "central-ny", n: "8", title: "[Best coffee before a tasting]" },
   { slot: "champlain-valley", n: "10", title: "[Spots open all winter]" },
-  { slot: "southern-tier", n: "7", title: "[Haunted upstate getaways]" },
+  { slot: "ember-hills", n: "7", title: "[Haunted upstate getaways]" },
 ];
 const collections = [
   { title: "Lake views", note: "Wineries", color: "bg-lake" },
