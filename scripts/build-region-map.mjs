@@ -7,21 +7,20 @@ import { geoConicConformal, geoPath } from "d3-geo";
 
 const topo = JSON.parse(readFileSync(new URL("../node_modules/us-atlas/counties-10m.json", import.meta.url)));
 
-// Counties that each region's AVA covers in whole or in part (approximate).
+// Counties per region: each AVA's counties, loosened so regions read as full shapes.
 // Areas outside these stay neutral on the map. Long Island is left off: upstate only.
 const REGION_COUNTIES = {
   "finger-lakes": ["Ontario", "Yates", "Seneca", "Schuyler", "Steuben", "Cayuga", "Tompkins", "Wayne", "Livingston", "Chemung", "Tioga", "Monroe", "Onondaga", "Cortland"],
-  "lake-erie": ["Chautauqua", "Erie"],
-  niagara: ["Niagara"],
+  "lake-erie": ["Chautauqua", "Erie", "Cattaraugus", "Allegany", "Wyoming"],
+  niagara: ["Niagara", "Orleans", "Genesee"],
   "hudson-valley": ["Columbia", "Dutchess", "Greene", "Orange", "Putnam", "Ulster"],
   "upper-hudson": ["Albany", "Rensselaer", "Saratoga", "Schenectady", "Warren", "Washington"],
   "champlain-valley": ["Clinton", "Essex"],
-  "thousand-islands": ["Jefferson", "St. Lawrence"],
+  "thousand-islands": ["Jefferson", "St. Lawrence", "Oswego", "Lewis"],
 };
 
 // Where a region is split or oddly shaped, place its label over these counties instead.
 const LABEL_COUNTIES = {
-  "lake-erie": ["Chautauqua"],
   "hudson-valley": ["Ulster", "Dutchess"],
   "thousand-islands": ["St. Lawrence"],
 };

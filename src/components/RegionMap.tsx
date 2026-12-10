@@ -14,19 +14,17 @@ export const REGION_COLORS: Record<string, string> = {
 // Small nudges so labels sit clear of neighbors.
 const LABEL_NUDGE: Record<string, [number, number]> = {
   "finger-lakes": [4, -6],
-  niagara: [-82, -22],
-  "lake-erie": [0, 0],
+  niagara: [-14, 6],
   "champlain-valley": [2, 40],
 };
 // Labels placed outside their (small) shape, in dark ink on the white background.
-const OUTSIDE = new Set(["niagara"]);
+const OUTSIDE = new Set<string>();
 // Long names in narrow shapes break onto two lines.
 const LABEL_LINES: Record<string, string[]> = {
   "champlain-valley": ["Champlain", "Valley"],
   "thousand-islands": ["Thousand", "Islands"],
   "hudson-valley": ["Hudson River", "Region"],
   "upper-hudson": ["Upper", "Hudson"],
-  "lake-erie": ["Lake", "Erie"],
   niagara: ["Niagara", "Escarpment"],
 };
 
