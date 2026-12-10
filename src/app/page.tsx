@@ -34,19 +34,14 @@ export default function Home() {
         <div className="absolute inset-0 -z-10">
           <Photo slot="hero" priority />
         </div>
-        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#2a160c]/80 via-[#2a160c]/20 to-transparent" />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#2a160c]/45 to-transparent" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/60 via-black/15 to-transparent" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/40 to-transparent" />
         <div className="mx-auto w-full max-w-7xl px-6 pt-40 pb-20 md:pt-32">
           <Eyebrow className="text-white/90">Upstate New York wine country</Eyebrow>
           <h1 className="mt-4 max-w-5xl font-display text-6xl leading-[0.98] font-bold tracking-tight text-white drop-shadow-[0_2px_24px_rgba(42,22,12,0.45)] md:text-8xl">
             Home of <span className="text-[#f5c46b] italic">America&rsquo;s Best Wine Region</span>
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-white/90 md:text-xl">Every winery in upstate New York, plus the breweries, pubs, downtowns and hidden gems that make the trip.</p>
-          <form action="/map" className="mt-10 flex max-w-2xl flex-wrap gap-2 rounded-3xl sm:rounded-full bg-white/95 p-2 shadow-2xl">
-            <label htmlFor="q" className="sr-only">Search</label>
-            <input id="q" name="q" placeholder="Search wineries, towns, trails" className="min-h-12 flex-[1_1_220px] rounded-full bg-transparent px-5 outline-none placeholder:text-muted" />
-            <button className="min-h-12 rounded-full bg-wine px-7 font-semibold text-white transition-colors hover:bg-wine-dark">Explore the map</button>
-          </form>
           <p className="mt-6 text-sm text-white/70">The Finger Lakes: voted Best Wine Region in the USA Today 10Best Readers&rsquo; Choice Awards, 2018 and 2019.</p>
         </div>
       </section>

@@ -13,4 +13,4 @@ Only use photos we own or are licensed to use commercially.
 | library/glasses-vineyard-view.jpg | Uploaded by Colleen (stock) | [Confirm license] |
 | library/white-wine-table.jpg | Uploaded by Colleen (stock) | [Confirm license] |
 | library/woman-vineyard.jpg | Uploaded by Colleen (stock) | [Confirm license] |
-| hero.jpg | Uploaded by Colleen (stock; "wine glasses with vineyard scenery", golden-hour graded) | [Confirm license] |
+| hero.jpg | Uploaded by Colleen (stock; "wine glasses with vineyard scenery") | [Confirm license] |
