@@ -1,14 +1,14 @@
 // Photo slots. Put a photo in /public/images and set its path here; until then
 // each slot shows an illustrated landscape in its palette. Record the
 // photographer and license for every photo in /public/images/CREDITS.md.
-export type PhotoSlot = { src?: string; alt: string; palette: Palette };
+export type PhotoSlot = { src?: string; alt: string; palette: Palette; position?: string }; // position = CSS object-position for cropping
 export type Palette = "dusk" | "harvest" | "lake" | "frost" | "forest" | "ember";
 
 export const PHOTOS: Record<string, PhotoSlot> = {
   hero: { src: "/images/hero-sunset.jpg", alt: "A glass of rose raised toward a sunset sky over rolling hills", palette: "dusk" },
   "hero-glasses": { src: "/images/hero-glasses.jpg", alt: "Two glasses of white wine on a post in front of vineyard rows and a winery", palette: "dusk" },
   "hero-lake": { src: "/images/hero-lake.jpg", alt: "Vineyard rows running down to a lake", palette: "dusk" },
-  "finger-lakes": { alt: "Finger Lakes vineyards", palette: "lake" },
+  "finger-lakes": { src: "/images/finger-lakes-hero.jpg", alt: "A glass of white wine glowing against a sunset over the hills", palette: "dusk", position: "center 22%" },
   "hudson-valley": { alt: "Hudson Valley hills", palette: "harvest" },
   "lake-erie": { alt: "Lake Erie grape country", palette: "lake" },
   niagara: { alt: "Niagara escarpment vineyards", palette: "forest" },
@@ -24,4 +24,6 @@ export const PHOTOS: Record<string, PhotoSlot> = {
   "glasses-vineyard-view": { src: "/images/library/glasses-vineyard-view.jpg", alt: "Two glasses of white wine in front of a vineyard", palette: "forest" },
   "white-wine-table": { src: "/images/library/white-wine-table.jpg", alt: "A glass of white wine on a patio table", palette: "harvest" },
   "woman-vineyard": { src: "/images/library/woman-vineyard.jpg", alt: "A woman holding a glass of rose in a vineyard", palette: "harvest" },
+  "white-wine-sunny": { src: "/images/library/white-wine-sunny.jpg", alt: "A glass of white wine raised outdoors on a sunny day", palette: "harvest" },
+  "red-wine-firepit": { src: "/images/library/red-wine-firepit.jpg", alt: "A glass of red wine beside a glowing fire pit", palette: "ember" },
 };

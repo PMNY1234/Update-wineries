@@ -14,3 +14,6 @@ Only use photos we own or are licensed to use commercially.
 | library/white-wine-table.jpg | Uploaded by Colleen (stock) | [Confirm license] |
 | library/woman-vineyard.jpg | Uploaded by Colleen (stock) | [Confirm license] |
 | hero-glasses.jpg | Uploaded by Colleen (stock; "wine glasses with vineyard scenery") | [Confirm license] |
+| finger-lakes-hero.jpg | Uploaded by Colleen (stock; "white wine during sunset") | [Confirm license] |
+| library/white-wine-sunny.jpg | Uploaded by Colleen (stock) | [Confirm license] |
+| library/red-wine-firepit.jpg | Uploaded by Colleen (stock) | [Confirm license] |

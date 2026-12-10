@@ -24,7 +24,7 @@ export async function generateMetadata(props: PageProps<"/regions/[slug]">): Pro
 }
 
 // Photo slots used for cards until each place has its own photo.
-const CARD_SLOTS = ["glass-on-post", "white-wine-table", "glasses-vineyard-view", "glasses-nature", "glass-sunset-hills", "woman-vineyard"];
+const CARD_SLOTS = ["white-wine-sunny", "glass-on-post", "white-wine-table", "glasses-vineyard-view", "glasses-nature", "glass-sunset-hills", "woman-vineyard"];
 
 function Heading({ eyebrow, title, intro }: { eyebrow: string; title: string; intro?: string }) {
   return (
@@ -51,7 +51,7 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
         <div className="absolute inset-0 -z-10">
           <Photo slot={region.slug} priority />
         </div>
-        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/70 via-black/20 to-black/30" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/55 via-transparent to-black/25" />
         <div className="mx-auto w-full max-w-7xl px-6 pt-40 pb-14 text-white md:pt-28">
           <p className="eyebrow text-gold">Upstate New York wine region</p>
           <h1 className="mt-3 font-display text-5xl font-semibold md:text-7xl">{region.name}</h1>
@@ -190,7 +190,7 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
         <section>
           <Heading eyebrow="Stories" title={`More from the ${region.name}`} />
           <div className="mt-8 grid gap-6 md:grid-cols-3">
-            {["woman-vineyard", "glass-sunset-hills", "white-wine-table"].map((slot) => (
+            {["red-wine-firepit", "woman-vineyard", "white-wine-table"].map((slot) => (
               <article key={slot} className="group">
                 <div className="relative h-56 overflow-hidden rounded-2xl">
                   <Photo slot={slot} sizes="(min-width:768px) 33vw, 100vw" />
