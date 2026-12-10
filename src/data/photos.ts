@@ -14,4 +14,11 @@ export const PHOTOS: Record<string, PhotoSlot> = {
   "champlain-valley": { alt: "Champlain Valley at dawn", palette: "frost" },
   "central-ny": { alt: "Central New York farmland", palette: "harvest" },
   "southern-tier": { alt: "Southern Tier hills", palette: "ember" },
+  // Lifestyle library (uploaded by Colleen; stock, license to confirm)
+  "glass-on-post": { src: "/images/library/glass-on-post.jpg", alt: "A glass of white wine on a post beside the vines", palette: "forest" },
+  "glass-sunset-hills": { src: "/images/library/glass-sunset-hills.jpg", alt: "A glass of rose raised against a sunset over the hills", palette: "dusk" },
+  "glasses-nature": { src: "/images/library/glasses-nature.jpg", alt: "Glasses of red and white wine on an outdoor table", palette: "harvest" },
+  "glasses-vineyard-view": { src: "/images/library/glasses-vineyard-view.jpg", alt: "Two glasses of white wine in front of a vineyard", palette: "forest" },
+  "white-wine-table": { src: "/images/library/white-wine-table.jpg", alt: "A glass of white wine on a patio table", palette: "harvest" },
+  "woman-vineyard": { src: "/images/library/woman-vineyard.jpg", alt: "A woman holding a glass of rose in a vineyard", palette: "harvest" },
 };

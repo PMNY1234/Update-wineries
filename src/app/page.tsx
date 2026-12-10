@@ -2,13 +2,13 @@ import RegionPicker from "@/components/RegionPicker";
 import Photo from "@/components/Photo";
 
 const stories = [
-  { slot: "southern-tier", tag: "Hidden gems", title: "[Story headline two]" },
-  { slot: "hudson-valley", tag: "Weekend", title: "[Story headline three]" },
-  { slot: "champlain-valley", tag: "Winter", title: "[Story headline four]" },
+  { slot: "glass-sunset-hills", tag: "Hidden gems", title: "[Story headline two]" },
+  { slot: "white-wine-table", tag: "Weekend", title: "[Story headline three]" },
+  { slot: "glasses-nature", tag: "Winter", title: "[Story headline four]" },
 ];
 const lists = [
-  { slot: "finger-lakes", n: "12", title: "[Tasting rooms with a lake view]" },
-  { slot: "niagara", n: "9", title: "[Dog-friendly wineries]" },
+  { slot: "glasses-vineyard-view", n: "12", title: "[Tasting rooms with a lake view]" },
+  { slot: "glass-on-post", n: "9", title: "[Dog-friendly wineries]" },
   { slot: "central-ny", n: "8", title: "[Best coffee before a tasting]" },
   { slot: "champlain-valley", n: "10", title: "[Spots open all winter]" },
   { slot: "southern-tier", n: "7", title: "[Haunted upstate getaways]" },
@@ -62,7 +62,7 @@ export default function Home() {
             <article className="group lg:col-span-3">
               <div className="relative aspect-[16/10] overflow-hidden rounded-2xl">
                 <div className="absolute inset-0 transition-transform duration-700 group-hover:scale-105">
-                  <Photo slot="finger-lakes" sizes="(min-width: 1024px) 720px, 100vw" />
+                  <Photo slot="woman-vineyard" sizes="(min-width: 1024px) 720px, 100vw" />
                 </div>
                 <span className="eyebrow absolute top-4 left-4 rounded-full bg-white/90 px-3 py-1.5 text-wine">The lead</span>
               </div>
@@ -135,7 +135,7 @@ export default function Home() {
       {/* Newsletter */}
       <section aria-label="Newsletter" className="relative isolate overflow-hidden">
         <div className="absolute inset-0 -z-10">
-          <Photo slot="southern-tier" sizes="100vw" />
+          <Photo slot="glass-sunset-hills" sizes="100vw" />
         </div>
         <div className="absolute inset-0 -z-10 bg-wine-dark/85" />
         <div className="mx-auto max-w-2xl px-6 py-24 text-center text-white">
