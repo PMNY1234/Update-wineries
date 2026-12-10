@@ -12,7 +12,7 @@ const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], axe
 export const metadata: Metadata = {
   title: { default: `${SITE_NAME}: ${SITE_TAGLINE}`, template: `%s | ${SITE_NAME}` },
   openGraph: { siteName: SITE_NAME },
-  description: "Every upstate New York winery on one map, plus the breweries, pubs, downtowns, hikes and hidden gems around them.",
+  description: "For the love of wine and discovery: upstate New York wineries, plus the breweries, pubs, downtowns, hikes and hidden gems around them.",
 };
 
 
