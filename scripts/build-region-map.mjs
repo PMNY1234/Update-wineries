@@ -7,20 +7,21 @@ import { geoConicConformal, geoPath } from "d3-geo";
 
 const topo = JSON.parse(readFileSync(new URL("../node_modules/us-atlas/counties-10m.json", import.meta.url)));
 
-// County membership per region (by county name). Finger Lakes follows Finger Lakes
-// Wine Country, which includes Steuben, Schuyler, Chemung and Tioga. Others are approximate.
+// Counties that each region's AVA covers in whole or in part (approximate).
+// Areas outside these stay neutral on the map. Long Island is left off: upstate only.
 const REGION_COUNTIES = {
-  niagara: ["Niagara", "Erie", "Orleans", "Genesee", "Wyoming"],
-  "lake-erie": ["Chautauqua", "Cattaraugus", "Allegany"],
-  "finger-lakes": ["Ontario", "Yates", "Seneca", "Schuyler", "Steuben", "Cayuga", "Tompkins", "Wayne", "Livingston", "Chemung", "Tioga", "Monroe"],
-  "central-ny": ["Onondaga", "Oswego", "Madison", "Oneida", "Cortland", "Chenango", "Otsego", "Broome"],
-  "thousand-islands": ["Jefferson", "St. Lawrence"],
+  "finger-lakes": ["Ontario", "Yates", "Seneca", "Schuyler", "Steuben", "Cayuga", "Tompkins", "Wayne", "Livingston", "Chemung", "Tioga", "Monroe", "Onondaga", "Cortland"],
+  "lake-erie": ["Chautauqua", "Erie"],
+  niagara: ["Niagara"],
+  "hudson-valley": ["Columbia", "Dutchess", "Greene", "Orange", "Putnam", "Ulster"],
+  "upper-hudson": ["Albany", "Rensselaer", "Saratoga", "Schenectady", "Warren", "Washington"],
   "champlain-valley": ["Clinton", "Essex"],
-  "hudson-valley": ["Columbia", "Greene", "Dutchess", "Ulster", "Orange", "Putnam"],
+  "thousand-islands": ["Jefferson", "St. Lawrence"],
 };
 
 // Where a region is split or oddly shaped, place its label over these counties instead.
 const LABEL_COUNTIES = {
+  "lake-erie": ["Erie"],
   "hudson-valley": ["Ulster", "Dutchess"],
   "thousand-islands": ["St. Lawrence"],
 };

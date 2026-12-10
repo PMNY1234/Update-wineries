@@ -9,7 +9,7 @@ const stories = [
 const lists = [
   { slot: "glasses-vineyard-view", n: "12", title: "[Tasting rooms with a lake view]" },
   { slot: "glass-on-post", n: "9", title: "[Dog-friendly wineries]" },
-  { slot: "central-ny", n: "8", title: "[Best coffee before a tasting]" },
+  { slot: "upper-hudson", n: "8", title: "[Best coffee before a tasting]" },
   { slot: "champlain-valley", n: "10", title: "[Spots open all winter]" },
   { slot: "ember-hills", n: "7", title: "[Haunted upstate getaways]" },
 ];

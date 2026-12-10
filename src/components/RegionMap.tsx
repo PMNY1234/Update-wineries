@@ -8,19 +8,25 @@ export const REGION_COLORS: Record<string, string> = {
   niagara: "#55699e",
   "thousand-islands": "#3d7a80",
   "champlain-valley": "#4f7a4a",
-  "central-ny": "#83557f",
+  "upper-hudson": "#83557f",
 };
 
 // Small nudges so labels sit clear of neighbors.
 const LABEL_NUDGE: Record<string, [number, number]> = {
   "finger-lakes": [4, -6],
+  niagara: [-82, -22],
+  "lake-erie": [-14, 6],
   "champlain-valley": [2, 40],
 };
+// Labels placed outside their (small) shape, in dark ink on the white background.
+const OUTSIDE = new Set(["niagara"]);
 // Long names in narrow shapes break onto two lines.
 const LABEL_LINES: Record<string, string[]> = {
   "champlain-valley": ["Champlain", "Valley"],
   "thousand-islands": ["Thousand", "Islands"],
-  "hudson-valley": ["Hudson", "Valley"],
+  "hudson-valley": ["Hudson River", "Region"],
+  "upper-hudson": ["Upper", "Hudson"],
+  niagara: ["Niagara", "Escarpment"],
 };
 
 type Props = { selected?: string; onHover?: (slug: string) => void };
@@ -59,9 +65,9 @@ export default function RegionMap({ selected, onHover }: Props) {
             className="font-display"
             fontSize="17"
             fontWeight="600"
-            fill="#fff"
-            stroke="rgba(0,0,0,0.35)"
-            strokeWidth="3"
+            fill={OUTSIDE.has(r.slug) ? REGION_COLORS[r.slug] : "#fff"}
+            stroke={OUTSIDE.has(r.slug) ? "#fff" : "rgba(0,0,0,0.35)"}
+            strokeWidth={OUTSIDE.has(r.slug) ? 4 : 3}
             paintOrder="stroke"
           >
             {(LABEL_LINES[r.slug] ?? [name(r.slug)]).map((line, i, all) => (
