@@ -34,8 +34,8 @@ export default function Home() {
         <div className="absolute inset-0 -z-10">
           <Photo slot="hero" priority />
         </div>
-        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/75 via-black/25 to-black/10" />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/45 to-transparent" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#2a160c]/80 via-[#2a160c]/20 to-transparent" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#2a160c]/45 to-transparent" />
         <div className="mx-auto w-full max-w-7xl px-6 pt-32 pb-20">
           <Eyebrow className="text-white/90">Upstate New York wine country</Eyebrow>
           <h1 className="mt-4 max-w-4xl font-display text-5xl leading-[1.02] font-semibold text-white md:text-7xl">[POWER HEADLINE]</h1>
