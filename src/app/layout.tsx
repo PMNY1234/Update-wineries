@@ -7,7 +7,7 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], axes: ["SOFT", "opsz"] });
 
 export const metadata: Metadata = {
-  title: { default: "[SITE NAME]: Upstate New York wineries and the places around them", template: "%s | [SITE NAME]" },
+  title: { default: "[SITE NAME]: Home of America's Best Wine Region", template: "%s | [SITE NAME]" },
   description: "Every upstate New York winery on one map, plus the breweries, pubs, downtowns, hikes and hidden gems around them.",
 };
 
