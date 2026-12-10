@@ -2,7 +2,7 @@ import RegionPicker from "@/components/RegionPicker";
 import Photo from "@/components/Photo";
 
 const stories = [
-  { slot: "glass-sunset-hills", tag: "Hidden gems", title: "[Story headline two]" },
+  { slot: "glass-on-post", tag: "Hidden gems", title: "[Story headline two]" },
   { slot: "white-wine-table", tag: "Weekend", title: "[Story headline three]" },
   { slot: "glasses-nature", tag: "Winter", title: "[Story headline four]" },
 ];
@@ -30,13 +30,13 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section aria-label="Intro" className="relative isolate flex h-[88vh] min-h-[600px] max-h-[860px] items-end overflow-hidden">
+      <section aria-label="Intro" className="relative isolate flex min-h-[600px] items-end overflow-hidden md:h-[88vh] md:max-h-[860px]">
         <div className="absolute inset-0 -z-10">
           <Photo slot="hero" priority />
         </div>
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#2a160c]/80 via-[#2a160c]/20 to-transparent" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#2a160c]/45 to-transparent" />
-        <div className="mx-auto w-full max-w-7xl px-6 pt-32 pb-20">
+        <div className="mx-auto w-full max-w-7xl px-6 pt-40 pb-20 md:pt-32">
           <Eyebrow className="text-white/90">Upstate New York wine country</Eyebrow>
           <h1 className="mt-4 max-w-5xl font-display text-6xl leading-[0.98] font-bold tracking-tight text-white drop-shadow-[0_2px_24px_rgba(42,22,12,0.45)] md:text-8xl">
             Home of <span className="text-[#f5c46b] italic">America&rsquo;s Best Wine Region</span>
@@ -138,7 +138,7 @@ export default function Home() {
       {/* Newsletter */}
       <section aria-label="Newsletter" className="relative isolate overflow-hidden">
         <div className="absolute inset-0 -z-10">
-          <Photo slot="glass-sunset-hills" sizes="100vw" />
+          <Photo slot="hero-lake" sizes="100vw" />
         </div>
         <div className="absolute inset-0 -z-10 bg-wine-dark/85" />
         <div className="mx-auto max-w-2xl px-6 py-24 text-center text-white">

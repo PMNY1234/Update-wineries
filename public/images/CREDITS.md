@@ -5,7 +5,8 @@ Only use photos we own or are licensed to use commercially.
 
 | File | Source | License |
 | --- | --- | --- |
-| hero.jpg | Uploaded by Colleen (stock; original file "vineyards-in-italy-at-sunset") | [Confirm license] |
+| hero-lake.jpg | Uploaded by Colleen (stock; original file "vineyards-in-italy-at-sunset"; golden-hour graded) |
+| hero.jpg | Uploaded by Colleen (stock; "wine glass with sunset sky", mirrored) | [Confirm license] |
 | library/glass-on-post.jpg | Uploaded by Colleen (stock) | [Confirm license] |
 | library/glass-sunset-hills.jpg | Uploaded by Colleen (stock) | [Confirm license] |
 | library/glasses-nature.jpg | Uploaded by Colleen (stock) | [Confirm license] |
