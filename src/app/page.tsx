@@ -41,7 +41,7 @@ export default function Home() {
           <h1 className="mt-4 max-w-5xl font-display text-6xl leading-[0.98] font-bold tracking-tight text-white drop-shadow-[0_2px_24px_rgba(42,22,12,0.45)] md:text-8xl">
             Home of <span className="text-[#f5c46b] italic">America&rsquo;s Best Wine Region</span>
           </h1>
-          <p className="mt-6 max-w-2xl text-lg text-white/90 md:text-xl">For the love of wine and the thrill of discovery, one glass and one back road at a time.</p>
+          <p className="mt-6 max-w-2xl text-lg text-white/90 md:text-xl">For the love of wine, discovery, and Upstate NY, one glass at a time.</p>
           <p className="mt-6 text-sm text-white/70">The Finger Lakes: voted Best Wine Region in the USA Today 10Best Readers&rsquo; Choice Awards, 2018 and 2019.</p>
         </div>
       </section>
