@@ -7,12 +7,13 @@ import { geoConicConformal, geoPath } from "d3-geo";
 
 const topo = JSON.parse(readFileSync(new URL("../node_modules/us-atlas/counties-10m.json", import.meta.url)));
 
-// County membership per region (by county name). Approximate: edit to taste.
+// County membership per region (by county name). Finger Lakes follows Finger Lakes
+// Wine Country, which includes Steuben, Schuyler, Chemung and Tioga. Others are approximate.
 const REGION_COUNTIES = {
   niagara: ["Niagara", "Erie", "Orleans"],
   "lake-erie": ["Chautauqua"],
-  "finger-lakes": ["Ontario", "Yates", "Seneca", "Schuyler", "Steuben", "Cayuga", "Tompkins", "Wayne", "Livingston"],
-  "southern-tier": ["Allegany", "Cattaraugus", "Chemung", "Tioga", "Broome"],
+  "finger-lakes": ["Ontario", "Yates", "Seneca", "Schuyler", "Steuben", "Cayuga", "Tompkins", "Wayne", "Livingston", "Chemung", "Tioga"],
+  "southern-tier": ["Allegany", "Cattaraugus", "Broome"],
   "central-ny": ["Onondaga", "Oswego", "Madison", "Oneida", "Cortland", "Chenango", "Otsego"],
   "thousand-islands": ["Jefferson", "St. Lawrence"],
   "champlain-valley": ["Clinton", "Essex"],
