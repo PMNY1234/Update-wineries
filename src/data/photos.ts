@@ -5,7 +5,8 @@ export type PhotoSlot = { src?: string; alt: string; palette: Palette };
 export type Palette = "dusk" | "harvest" | "lake" | "frost" | "forest" | "ember";
 
 export const PHOTOS: Record<string, PhotoSlot> = {
-  hero: { src: "/images/hero.jpg", alt: "A glass of rose raised toward a sunset sky over rolling hills", palette: "dusk" },
+  hero: { src: "/images/hero.jpg", alt: "Two glasses of white wine on a post in front of vineyard rows and a winery", palette: "dusk" },
+  "hero-sunset": { src: "/images/hero-sunset.jpg", alt: "A glass of rose raised toward a sunset sky over rolling hills", palette: "dusk" },
   "hero-lake": { src: "/images/hero-lake.jpg", alt: "Vineyard rows running down to a lake", palette: "dusk" },
   "finger-lakes": { alt: "Finger Lakes vineyards", palette: "lake" },
   "hudson-valley": { alt: "Hudson Valley hills", palette: "harvest" },
