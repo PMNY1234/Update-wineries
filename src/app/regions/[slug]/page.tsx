@@ -122,18 +122,27 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
         {/* 6. Must-visit picks */}
         {c?.picks && (
           <section>
-            <Heading eyebrow="Must-visit picks" title="Where to start" intro="Sample cards. Our picks will fill in as we build out the winery data." />
+            <Heading eyebrow="Must-visit picks" title="Our picks" intro="A few favorites and why we love them. Sample cards for now." />
             <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {c.picks.map((p, i) => (
-                <article key={i} className="overflow-hidden rounded-2xl border border-line bg-white shadow-sm">
-                  <div className="relative h-44">
-                    <Photo slot={CARD_SLOTS[i % CARD_SLOTS.length]} sizes="(min-width:1024px) 25vw, 100vw" />
-                    <span className="absolute top-3 left-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-muted">Sample</span>
+                <article key={i} className="flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-sm">
+                  <div className="relative h-48">
+                    <Photo slot={p.photo ?? CARD_SLOTS[i % CARD_SLOTS.length]} sizes="(min-width:1024px) 25vw, 100vw" />
+                    {p.sample && <span className="absolute top-3 left-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-muted">Sample</span>}
+                    {p.photoCredit && <span className="absolute right-2 bottom-2 rounded bg-black/45 px-2 py-0.5 text-[11px] text-white/90">{p.photoCredit}</span>}
                   </div>
-                  <div className="p-5">
-                    <p className="eyebrow text-wine">{p.kind}</p>
-                    <h3 className="mt-1 font-display text-xl font-semibold">{p.title}</h3>
-                    <p className="mt-2 text-sm text-muted">{p.blurb}</p>
+                  <div className="flex flex-1 flex-col p-5">
+                    <p className="eyebrow text-wine">{p.where}</p>
+                    <h3 className="mt-1 font-display text-xl font-semibold">{p.name}</h3>
+                    <p className="mt-2 text-sm text-muted">{p.why}</p>
+                    <a
+                      href={p.website ?? "#"}
+                      target={p.website ? "_blank" : undefined}
+                      rel={p.website ? "noopener" : undefined}
+                      className="mt-4 inline-flex items-center gap-1 pt-1 text-sm font-semibold text-wine hover:underline"
+                    >
+                      Visit their website <span aria-hidden="true">&#8599;</span>
+                    </a>
                   </div>
                 </article>
               ))}

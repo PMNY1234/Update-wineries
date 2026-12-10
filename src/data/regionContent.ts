@@ -6,6 +6,18 @@ import type { FaqItem } from "@/components/Faq";
 
 export type Trail = { name: string; lake: string; blurb: string; optional?: boolean };
 export type Feature = { title: string; kind: string; blurb: string };
+// A curated pick: light by design. We link out to the winery's own site
+// rather than rebuilding its profile. Photos come from the winery (with
+// permission) or a tourism library, so each can carry a credit line.
+export type Pick = {
+  name: string;
+  where: string; // town or lake
+  why: string; // one line, in our voice
+  photo?: string; // photo slot in src/data/photos.ts
+  photoCredit?: string; // e.g. "Photo: Example Winery"
+  website?: string;
+  sample?: boolean;
+};
 export type GuideSection = { heading: string; paragraphs: string[] };
 
 export type RegionContent = {
@@ -14,7 +26,7 @@ export type RegionContent = {
   intro?: string[]; // short 2-3 paragraph intro under the facts; full guide sits lower
   facts: { label: string; value: string }[];
   trails?: Trail[];
-  picks?: Feature[]; // sample until real data arrives
+  picks?: Pick[]; // 4 to 6 per region
   beyond?: Feature[];
   seasons?: { season: string; blurb: string }[];
   guideTitle?: string;
@@ -62,10 +74,10 @@ const fingerLakes: RegionContent = {
     },
   ],
   picks: [
-    { title: "[Winery name]", kind: "Winery · Seneca Lake", blurb: "Sample card. Real picks will come from our winery data." },
-    { title: "[Winery name]", kind: "Winery · Cayuga Lake", blurb: "Sample card. Real picks will come from our winery data." },
-    { title: "[Winery name]", kind: "Winery · Keuka Lake", blurb: "Sample card. Real picks will come from our winery data." },
-    { title: "[Brewery name]", kind: "Brewery · Ithaca", blurb: "Sample card. Real picks will come from our place data." },
+    { name: "[Winery name]", where: "Seneca Lake", why: "[One line on why it's worth the stop.]", photo: "white-wine-sunny", photoCredit: "[Photo credit]", sample: true },
+    { name: "[Winery name]", where: "Cayuga Lake", why: "[One line on why it's worth the stop.]", photo: "glass-on-post", photoCredit: "[Photo credit]", sample: true },
+    { name: "[Winery name]", where: "Keuka Lake", why: "[One line on why it's worth the stop.]", photo: "glasses-vineyard-view", photoCredit: "[Photo credit]", sample: true },
+    { name: "[Brewery name]", where: "Ithaca", why: "[One line on why it's worth the stop.]", photo: "glasses-nature", photoCredit: "[Photo credit]", sample: true },
   ],
   beyond: [
     { title: "Watkins Glen State Park", kind: "Waterfalls", blurb: "A stone gorge trail past 19 waterfalls, a short drive from the Seneca wineries." },
