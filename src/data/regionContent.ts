@@ -11,6 +11,7 @@ export type GuideSection = { heading: string; paragraphs: string[] };
 export type RegionContent = {
   whyLove: string;
   metaDescription: string;
+  intro?: string[]; // short 2-3 paragraph intro under the facts; full guide sits lower
   facts: { label: string; value: string }[];
   trails?: Trail[];
   picks?: Feature[]; // sample until real data arrives
@@ -26,6 +27,10 @@ const fingerLakes: RegionContent = {
   whyLove: "Eleven glacial lakes, world-class Riesling, and waterfalls between tastings.",
   metaDescription:
     "Your guide to Finger Lakes wine country: the Seneca, Cayuga and Keuka wine trails, signature Riesling, breweries, waterfalls, small towns and the best times to visit.",
+  intro: [
+    "Steep vineyard slopes, deep blue water and some of the best Riesling in the world. The Finger Lakes are New York's biggest wine region, and readers of USA Today's 10Best voted it the best wine region in the country in 2018 and 2019.",
+    "Pick a lake and wander. Seneca has the most wineries, Cayuga had America's first organized wine trail, and Keuka is where the region's Riesling story began. In between are gorges with waterfalls, craft breweries and small towns made for a long lunch.",
+  ],
   facts: [
     { label: "Glacial lakes", value: "11" },
     { label: "Signature grape", value: "Riesling" },

@@ -73,6 +73,20 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
         </section>
       )}
 
+      {/* Short intro; the full SEO guide is further down */}
+      {c?.intro && (
+        <section aria-label="Introduction" className="mx-auto max-w-3xl px-6 pt-16">
+          {c.intro.map((p, i) => (
+            <p key={i} className={i === 0 ? "font-display text-2xl leading-snug text-ink md:text-3xl" : "mt-5 text-lg leading-relaxed text-ink/85"}>{p}</p>
+          ))}
+          {c.guide && (
+            <a href="#guide" className="mt-6 inline-flex items-center gap-2 font-semibold text-wine hover:underline">
+              Read the full guide <span aria-hidden="true">&rarr;</span>
+            </a>
+          )}
+        </section>
+      )}
+
       <div className="mx-auto max-w-7xl space-y-24 px-6 py-20">
         {/* 3. Map */}
         <section>
@@ -190,7 +204,7 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
 
         {/* SEO: long-form guide + FAQ */}
         {c?.guide && (
-          <section className="mx-auto max-w-3xl">
+          <section id="guide" className="mx-auto max-w-3xl scroll-mt-28">
             <p className="eyebrow text-wine">The guide</p>
             <h2 className="mt-2 font-display text-3xl font-semibold md:text-4xl">{c.guideTitle}</h2>
             <div className="mt-8 space-y-10">
