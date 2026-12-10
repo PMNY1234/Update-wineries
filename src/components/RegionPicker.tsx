@@ -59,7 +59,7 @@ export default function RegionPicker() {
               ))}
             </div>
           ) : (
-            <div className="rounded-2xl bg-paper p-4 shadow-sm md:p-8">
+            <div className="rounded-2xl bg-white p-4 shadow-sm md:p-8">
               <RegionMap selected={picked} onHover={setPicked} />
               <p className="mt-2 text-center text-sm text-muted">Tap a region to explore it.</p>
             </div>

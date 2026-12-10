@@ -30,8 +30,8 @@ export default function RegionMap({ selected, onHover }: Props) {
   const name = (slug: string) => REGIONS.find((r) => r.slug === slug)?.name ?? slug;
   return (
     <svg viewBox={`0 0 ${MAP_SIZE.width} ${MAP_SIZE.height}`} role="img" aria-label="Map of New York's wine regions" className="h-auto w-full">
-      <path d={STATE_PATH} fill="#ece4d8" />
-      <path d={COUNTY_PATHS} fill="none" stroke="#fffdf9" strokeWidth="0.8" />
+      <path d={STATE_PATH} fill="#ece9e4" />
+      <path d={COUNTY_PATHS} fill="none" stroke="#ffffff" strokeWidth="0.8" />
       {REGION_SHAPES.map((r) => {
         const on = r.slug === selected;
         return (
@@ -39,7 +39,7 @@ export default function RegionMap({ selected, onHover }: Props) {
             <path
               d={r.d}
               fill={REGION_COLORS[r.slug]}
-              stroke="#fffdf9"
+              stroke="#ffffff"
               strokeWidth={on ? 3 : 2}
               className={`cursor-pointer transition-[filter,opacity] duration-200 group-hover:brightness-115 group-focus-visible:brightness-115 ${on ? "" : "opacity-90"}`}
             />

@@ -10,9 +10,9 @@ const topo = JSON.parse(readFileSync(new URL("../node_modules/us-atlas/counties-
 // County membership per region (by county name). Finger Lakes follows Finger Lakes
 // Wine Country, which includes Steuben, Schuyler, Chemung and Tioga. Others are approximate.
 const REGION_COUNTIES = {
-  niagara: ["Niagara", "Erie", "Orleans"],
+  niagara: ["Niagara", "Erie", "Orleans", "Genesee", "Wyoming"],
   "lake-erie": ["Chautauqua", "Cattaraugus", "Allegany"],
-  "finger-lakes": ["Ontario", "Yates", "Seneca", "Schuyler", "Steuben", "Cayuga", "Tompkins", "Wayne", "Livingston", "Chemung", "Tioga"],
+  "finger-lakes": ["Ontario", "Yates", "Seneca", "Schuyler", "Steuben", "Cayuga", "Tompkins", "Wayne", "Livingston", "Chemung", "Tioga", "Monroe"],
   "central-ny": ["Onondaga", "Oswego", "Madison", "Oneida", "Cortland", "Chenango", "Otsego", "Broome"],
   "thousand-islands": ["Jefferson", "St. Lawrence"],
   "champlain-valley": ["Clinton", "Essex"],
