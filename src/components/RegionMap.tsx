@@ -9,6 +9,7 @@ export const REGION_COLORS: Record<string, string> = {
   "thousand-islands": "#3d7a80",
   "champlain-valley": "#4f7a4a",
   "upper-hudson": "#83557f",
+  "mohawk-valley": "#a5683f",
 };
 
 // Small nudges so labels sit clear of neighbors.
@@ -25,6 +26,7 @@ const LABEL_LINES: Record<string, string[]> = {
   "thousand-islands": ["Thousand", "Islands"],
   "hudson-valley": ["Hudson River", "Region"],
   "upper-hudson": ["Upper", "Hudson"],
+  "mohawk-valley": ["Mohawk", "Valley"],
   niagara: ["Niagara", "Escarpment"],
 };
 

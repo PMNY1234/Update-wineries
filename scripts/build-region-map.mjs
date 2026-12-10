@@ -13,10 +13,12 @@ const REGION_COUNTIES = {
   "finger-lakes": ["Ontario", "Yates", "Seneca", "Schuyler", "Steuben", "Cayuga", "Tompkins", "Wayne", "Livingston", "Chemung", "Tioga", "Monroe", "Onondaga", "Cortland"],
   "lake-erie": ["Chautauqua", "Erie", "Cattaraugus", "Allegany", "Wyoming"],
   niagara: ["Niagara", "Orleans", "Genesee"],
-  "hudson-valley": ["Columbia", "Dutchess", "Greene", "Orange", "Putnam", "Ulster"],
+  "hudson-valley": ["Columbia", "Dutchess", "Greene", "Orange", "Putnam", "Ulster", "Delaware", "Sullivan", "Rockland", "Westchester"],
   "upper-hudson": ["Albany", "Rensselaer", "Saratoga", "Schenectady", "Warren", "Washington"],
-  "champlain-valley": ["Clinton", "Essex"],
+  "champlain-valley": ["Clinton", "Essex", "Franklin"],
   "thousand-islands": ["Jefferson", "St. Lawrence", "Oswego", "Lewis"],
+  // Not an AVA, but full of wineries, cideries and breweries along the Mohawk and around Cooperstown.
+  "mohawk-valley": ["Oneida", "Madison", "Herkimer", "Hamilton", "Fulton", "Montgomery", "Schoharie", "Otsego", "Chenango", "Broome"],
 };
 
 // Where a region is split or oddly shaped, place its label over these counties instead.

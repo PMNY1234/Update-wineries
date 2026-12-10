@@ -14,6 +14,7 @@ export const PHOTOS: Record<string, PhotoSlot> = {
   niagara: { alt: "Niagara escarpment vineyards", palette: "forest" },
   "thousand-islands": { alt: "Thousand Islands shoreline", palette: "lake" },
   "champlain-valley": { alt: "Champlain Valley at dawn", palette: "frost" },
+  "mohawk-valley": { alt: "Mohawk Valley farmland", palette: "forest" },
   "upper-hudson": { alt: "Upper Hudson farmland", palette: "harvest" },
   "ember-hills": { alt: "Hills at dusk", palette: "ember" },
   // Lifestyle library (uploaded by Colleen; stock, license to confirm)

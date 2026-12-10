@@ -10,6 +10,7 @@ export const REGIONS: Region[] = [
   { slug: "niagara", name: "Niagara Escarpment", tagline: "[Tagline]", center: [43.17, -78.75], zoom: 10 },
   { slug: "thousand-islands", name: "Thousand Islands", tagline: "[Tagline]", center: [44.25, -75.95], zoom: 10 },
   { slug: "champlain-valley", name: "Champlain Valley", tagline: "[Tagline]", center: [44.6, -73.5], zoom: 9 },
+  { slug: "mohawk-valley", name: "Mohawk Valley", tagline: "[Tagline]", center: [42.95, -75.0], zoom: 9 },
   { slug: "upper-hudson", name: "Upper Hudson", tagline: "[Tagline]", center: [43.0, -73.7], zoom: 9 },
 ];
 
