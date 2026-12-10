@@ -30,13 +30,13 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section aria-label="Intro" className="relative isolate flex min-h-[600px] items-end overflow-hidden md:h-[88vh] md:max-h-[860px]">
+      <section aria-label="Intro" className="relative isolate flex min-h-[600px] items-center overflow-hidden md:h-[88vh] md:max-h-[860px]">
         <div className="absolute inset-0 -z-10">
           <Photo slot="hero" priority />
         </div>
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/60 via-black/15 to-transparent" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/40 to-transparent" />
-        <div className="mx-auto w-full max-w-7xl px-6 pt-40 pb-20 md:pt-32">
+        <div className="mx-auto w-full max-w-7xl px-6 pt-32 pb-24 md:pt-20 md:pb-40">
           <Eyebrow className="text-white/90">Upstate New York wine country</Eyebrow>
           <h1 className="mt-4 max-w-5xl font-display text-6xl leading-[0.98] font-bold tracking-tight text-white drop-shadow-[0_2px_24px_rgba(42,22,12,0.45)] md:text-8xl">
             Home of <span className="text-[#f5c46b] italic">America&rsquo;s Best Wine Region</span>
