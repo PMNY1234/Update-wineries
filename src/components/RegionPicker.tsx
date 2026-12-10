@@ -2,13 +2,13 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import PlaceMap from "./PlaceMapLazy";
+import RegionMap from "./RegionMap";
 import Photo from "./Photo";
 import { REGIONS } from "@/data/regions";
 import { placesInRegion } from "@/data/places";
 
 export default function RegionPicker() {
-  const [view, setView] = useState<"list" | "map">("list");
+  const [view, setView] = useState<"list" | "map">("map");
   const [picked, setPicked] = useState("finger-lakes");
   const region = REGIONS.find((r) => r.slug === picked)!;
   const count = placesInRegion(picked).length;
@@ -59,12 +59,13 @@ export default function RegionPicker() {
               ))}
             </div>
           ) : (
-            <div className="overflow-hidden rounded-2xl shadow-sm">
-              <PlaceMap places={[]} regions={REGIONS} focus={region} onPickRegion={setPicked} height={520} />
+            <div className="rounded-2xl bg-paper p-4 shadow-sm md:p-8">
+              <RegionMap selected={picked} onHover={setPicked} />
+              <p className="mt-2 text-center text-sm text-muted">Tap a region to explore it.</p>
             </div>
           )}
         </div>
-        <aside className="flex flex-[1_1_280px] flex-col overflow-hidden rounded-2xl bg-paper shadow-sm">
+        <aside className="flex flex-[1_1_280px] flex-col self-start overflow-hidden rounded-2xl bg-paper shadow-sm">
           <div className="relative h-44">
             <Photo slot={region.slug} sizes="320px" />
           </div>
@@ -73,7 +74,7 @@ export default function RegionPicker() {
             <h3 className="mt-2 font-display text-3xl font-semibold">{region.name}</h3>
             <p className="mt-2 text-muted">{region.tagline}</p>
             <p className="mt-4 text-sm text-muted">{count} places so far (sample data)</p>
-            <Link href={`/regions/${region.slug}`} className="mt-auto inline-flex min-h-11 items-center justify-center rounded-full bg-wine px-6 pt-0 font-semibold text-white transition-colors hover:bg-wine-dark">
+            <Link href={`/regions/${region.slug}`} className="mt-6 inline-flex min-h-11 items-center justify-center rounded-full bg-wine px-6 pt-0 font-semibold text-white transition-colors hover:bg-wine-dark">
               Explore {region.name}
             </Link>
           </div>
