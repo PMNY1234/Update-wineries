@@ -21,7 +21,7 @@ const REGION_COUNTIES = {
 
 // Where a region is split or oddly shaped, place its label over these counties instead.
 const LABEL_COUNTIES = {
-  "lake-erie": ["Erie"],
+  "lake-erie": ["Chautauqua"],
   "hudson-valley": ["Ulster", "Dutchess"],
   "thousand-islands": ["St. Lawrence"],
 };

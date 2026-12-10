@@ -59,13 +59,13 @@ export default function RegionPicker() {
               ))}
             </div>
           ) : (
-            <div className="rounded-2xl bg-white p-4 shadow-sm md:p-8">
+            <div className="rounded-2xl border border-line bg-white p-4 shadow-[0_8px_30px_rgba(31,26,23,0.08)] md:p-8">
               <RegionMap selected={picked} onHover={setPicked} />
               <p className="mt-2 text-center text-sm text-muted">Tap a region to explore it.</p>
             </div>
           )}
         </div>
-        <aside className="flex flex-[1_1_280px] flex-col self-start overflow-hidden rounded-2xl bg-paper shadow-sm">
+        <aside className="flex flex-[1_1_280px] flex-col self-start overflow-hidden rounded-2xl border border-line bg-white shadow-[0_8px_30px_rgba(31,26,23,0.08)]">
           <div className="relative h-44">
             <Photo slot={region.slug} sizes="320px" />
           </div>

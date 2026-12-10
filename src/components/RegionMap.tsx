@@ -15,7 +15,7 @@ export const REGION_COLORS: Record<string, string> = {
 const LABEL_NUDGE: Record<string, [number, number]> = {
   "finger-lakes": [4, -6],
   niagara: [-82, -22],
-  "lake-erie": [-14, 6],
+  "lake-erie": [0, 0],
   "champlain-valley": [2, 40],
 };
 // Labels placed outside their (small) shape, in dark ink on the white background.
@@ -26,6 +26,7 @@ const LABEL_LINES: Record<string, string[]> = {
   "thousand-islands": ["Thousand", "Islands"],
   "hudson-valley": ["Hudson River", "Region"],
   "upper-hudson": ["Upper", "Hudson"],
+  "lake-erie": ["Lake", "Erie"],
   niagara: ["Niagara", "Escarpment"],
 };
 
@@ -36,7 +37,7 @@ export default function RegionMap({ selected, onHover }: Props) {
   const name = (slug: string) => REGIONS.find((r) => r.slug === slug)?.name ?? slug;
   return (
     <svg viewBox={`0 0 ${MAP_SIZE.width} ${MAP_SIZE.height}`} role="img" aria-label="Map of New York's wine regions" className="h-auto w-full">
-      <path d={STATE_PATH} fill="#ece9e4" />
+      <path d={STATE_PATH} fill="#f1efec" />
       <path d={COUNTY_PATHS} fill="none" stroke="#ffffff" strokeWidth="0.8" />
       {REGION_SHAPES.map((r) => {
         const on = r.slug === selected;
@@ -52,7 +53,7 @@ export default function RegionMap({ selected, onHover }: Props) {
           </a>
         );
       })}
-      <path d={STATE_PATH} fill="none" stroke="#c9bba6" strokeWidth="1.2" pointerEvents="none" />
+      <path d={STATE_PATH} fill="none" stroke="#d6d1ca" strokeWidth="1.2" pointerEvents="none" />
       {REGION_SHAPES.map((r) => {
         const [dx, dy] = LABEL_NUDGE[r.slug] ?? [0, 0];
         return (

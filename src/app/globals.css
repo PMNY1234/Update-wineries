@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-cream: #faf6ef;
-  --color-paper: #fffdf9;
+  --color-cream: #ffffff;
+  --color-paper: #f7f6f4;
   --color-ink: #1f1a17;
   --color-muted: #6b625b;
-  --color-line: #e6ddd0;
+  --color-line: #e7e4df;
   --color-wine: #6b1f2e;
   --color-wine-dark: #4a1420;
   --color-vine: #2f4a3a;
