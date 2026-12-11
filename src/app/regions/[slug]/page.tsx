@@ -64,7 +64,7 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
       {/* 2. Quick facts */}
       {c && (
         <section aria-label="Quick facts" className="border-b border-line">
-          <dl className="mx-auto grid max-w-7xl gap-x-8 gap-y-6 px-6 py-10 sm:grid-cols-2 lg:grid-cols-5">
+          <dl className="mx-auto grid max-w-7xl gap-x-8 gap-y-6 px-6 py-10 sm:grid-cols-3">
             {c.facts.map((f) => (
               <div key={f.label}>
                 <dt className="eyebrow text-muted">{f.label}</dt>
@@ -101,13 +101,24 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
         {/* 4. Wine trails */}
         {c?.trails && (
           <section>
-            <Heading eyebrow="Wine trails" title="Pick a lake, pick a trail" />
+            <Heading eyebrow="Wine trails" title="Every lake has a personality" intro="Pick the one that fits your mood. The trail sites have the maps and details." />
             <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {c.trails.map((t) => (
-                <article key={t.name} className="rounded-2xl border border-line bg-white p-6 shadow-sm">
-                  <p className="eyebrow text-lake">{t.lake}</p>
-                  <h3 className="mt-2 font-display text-xl font-semibold">{t.name}</h3>
-                  <p className="mt-2 text-sm text-muted">{t.blurb}</p>
+              {c.trails.map((t, i) => (
+                <article key={t.name} className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-sm">
+                  <div className="relative h-52">
+                    <Photo slot={t.photo ?? CARD_SLOTS[i % CARD_SLOTS.length]} sizes="(min-width:1024px) 25vw, 100vw" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
+                    <p className="absolute bottom-4 left-5 font-display text-3xl font-semibold text-white">{t.lake}</p>
+                  </div>
+                  <div className="flex flex-1 flex-col p-5">
+                    <p className="font-display text-lg font-semibold text-wine italic">{t.vibe}</p>
+                    <p className="mt-2 text-sm text-muted">{t.blurb}</p>
+                    {t.website && (
+                      <a href={t.website} target="_blank" rel="noopener" className="mt-auto inline-flex items-center gap-1 pt-4 text-sm font-semibold text-wine hover:underline">
+                        {t.name} <span aria-hidden="true">&#8599;</span>
+                      </a>
+                    )}
+                  </div>
                 </article>
               ))}
             </div>
@@ -171,7 +182,7 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
         {/* 8 + 9. Events/seasons with sponsor box */}
         <section className="grid gap-10 lg:grid-cols-[1fr_340px]">
           <div>
-            <Heading eyebrow="Events and seasons" title="When to go" />
+            <Heading eyebrow="Seasons" title="When to go" />
             {c?.seasonsPhoto && (
               <figure className="mt-8">
                 <div className="relative h-64 overflow-hidden rounded-2xl md:h-80">
@@ -199,7 +210,6 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
                 ))}
               </div>
             )}
-            <p className="mt-6 rounded-2xl bg-paper p-5 text-sm text-muted">[Upcoming events will appear here once our events feed is live.]</p>
           </div>
           <AdSpot
             slot={`${slug}-box`}

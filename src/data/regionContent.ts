@@ -4,7 +4,9 @@
 // until the AI data pipeline (and later, the wineries themselves) fill them.
 import type { FaqItem } from "@/components/Faq";
 
-export type Trail = { name: string; lake: string; blurb: string; optional?: boolean };
+// A lake trail, in our voice. We link out to the official trail site for details
+// (hours, maps, member wineries) so there is nothing here to keep up to date.
+export type Trail = { name: string; lake: string; vibe: string; blurb: string; photo?: string; website?: string };
 export type Feature = { title: string; kind: string; blurb: string };
 // A curated pick: light by design. We link out to the winery's own site
 // rather than rebuilding its profile. Photos come from the winery (with
@@ -47,31 +49,40 @@ const fingerLakes: RegionContent = {
   facts: [
     { label: "Glacial lakes", value: "11" },
     { label: "Signature grape", value: "Riesling" },
-    { label: "Also loved", value: "Cabernet Franc, Pinot Noir, Gewürztraminer, sparkling" },
-    { label: "Wine trails", value: "Seneca, Cayuga, Keuka, Canandaigua" },
-    { label: "Best seasons", value: "Summer and fall harvest" },
+    { label: "Best time to go", value: "Harvest season" },
   ],
   trails: [
     {
       name: "Seneca Lake Wine Trail",
-      lake: "Seneca Lake",
-      blurb: "The deepest of the Finger Lakes and the biggest cluster of wineries, from Geneva down to Watkins Glen.",
+      lake: "Seneca",
+      vibe: "Big, bold and busy.",
+      blurb: "The deepest lake and the most wineries. Come for a lively summer Saturday and stay for the sunset.",
+      photo: "hero-glasses",
+      website: "https://senecalakewine.com/",
     },
     {
       name: "Cayuga Lake Wine Trail",
-      lake: "Cayuga Lake",
-      blurb: "Started in 1983, it calls itself the first organized wine trail in America. Easy hopping between Ithaca and Seneca Falls.",
+      lake: "Cayuga",
+      vibe: "The original.",
+      blurb: "America's first organized wine trail, with gorges and college-town Ithaca at the south end.",
+      photo: "glass-sunset-hills",
+      website: "https://www.cayugawinetrail.com/",
     },
     {
       name: "Keuka Lake Wine Trail",
-      lake: "Keuka Lake",
-      blurb: "The Y-shaped lake where Finger Lakes Riesling history began, anchored by the village of Hammondsport.",
+      lake: "Keuka",
+      vibe: "Small, sweet and storied.",
+      blurb: "The Y-shaped lake where Finger Lakes Riesling got its start. Slow down, you're on Keuka time.",
+      photo: "white-wine-sunset",
+      website: "https://www.keukawinetrail.com/",
     },
     {
       name: "Canandaigua Lake Wine Trail",
-      lake: "Canandaigua Lake",
-      blurb: "A smaller, quieter loop near the city of Canandaigua, the closest lake to Rochester.",
-      optional: true,
+      lake: "Canandaigua",
+      vibe: "Easygoing and close to home.",
+      blurb: "The nearest lake to Rochester and an easy day trip when you can't get away for the weekend.",
+      photo: "woman-vineyard",
+      website: "http://canandaiguawinetrail.com/",
     },
   ],
   picks: [
@@ -109,7 +120,6 @@ const fingerLakes: RegionContent = {
       paragraphs: [
         "Riesling is the region's signature. You will find it in every style, from bone-dry to lusciously sweet, and tasting a dry and a semi-dry side by side is one of the best ways to understand the lakes. Gewürztraminer and Grüner Veltliner show up on plenty of lists too.",
         "For reds, look for Cabernet Franc and Pinot Noir, which suit the cooler climate and tend toward lighter, peppery, fresh styles. Sparkling wine is a growing specialty, and many wineries also pour wines from hybrid grapes, fruit wines and ice wine. Don't be surprised to see cider and mead on the same tasting sheet.",
-        "The region has three official wine-growing areas, called AVAs: the broad Finger Lakes AVA, plus the smaller Seneca Lake and Cayuga Lake AVAs inside it.",
       ],
     },
     {
@@ -152,8 +162,8 @@ const fingerLakes: RegionContent = {
       a: "Riesling is the signature grape, made in styles from dry to sweet. The region is also known for Cabernet Franc, Pinot Noir, Gewürztraminer and sparkling wine.",
     },
     {
-      q: "How many wine trails are in the Finger Lakes?",
-      a: "The main lake-based trails are the Seneca Lake, Cayuga Lake, Keuka Lake and Canandaigua Lake wine trails. The Cayuga Lake Wine Trail, started in 1983, was the first organized wine trail in America.",
+      q: "Which lake should I visit first?",
+      a: "For a lively first trip with lots of choice, start with Seneca. For something slower and more scenic, try Keuka. Cayuga pairs beautifully with a stay in Ithaca, and Canandaigua is an easy day trip from Rochester.",
     },
     {
       q: "Do I need reservations for wine tastings?",
