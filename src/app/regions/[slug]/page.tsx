@@ -7,6 +7,7 @@ import Faq from "@/components/Faq";
 import { REGIONS, getRegion } from "@/data/regions";
 import { placesInRegion } from "@/data/places";
 import { getRegionContent } from "@/data/regionContent";
+import { PHOTOS } from "@/data/photos";
 
 export function generateStaticParams() {
   return REGIONS.map((r) => ({ slug: r.slug }));
@@ -170,6 +171,23 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
         <section className="grid gap-10 lg:grid-cols-[1fr_340px]">
           <div>
             <Heading eyebrow="Events and seasons" title="When to go" />
+            {c?.seasonsPhoto && (
+              <figure className="mt-8">
+                <div className="relative h-64 overflow-hidden rounded-2xl md:h-80">
+                  <Photo slot={c.seasonsPhoto} sizes="(min-width:1024px) 66vw, 100vw" />
+                </div>
+                {PHOTOS[c.seasonsPhoto]?.credit && (() => {
+                  const cr = PHOTOS[c.seasonsPhoto!].credit!;
+                  return (
+                    <figcaption className="mt-2 text-xs text-muted">
+                      Photo: {cr.author},{" "}
+                      <a href={cr.licenseHref} className="underline" target="_blank" rel="noopener license">{cr.license}</a>, via{" "}
+                      <a href={cr.sourceHref} className="underline" target="_blank" rel="noopener">{cr.source}</a>
+                    </figcaption>
+                  );
+                })()}
+              </figure>
+            )}
             {c?.seasons && (
               <div className="mt-8 grid gap-4 sm:grid-cols-2">
                 {c.seasons.map((s) => (

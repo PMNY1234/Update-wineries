@@ -29,6 +29,7 @@ export type RegionContent = {
   picks?: Pick[]; // 4 to 6 per region
   beyond?: Feature[];
   seasons?: { season: string; blurb: string }[];
+  seasonsPhoto?: string; // photo slot shown with "When to go"
   guideTitle?: string;
   guide?: GuideSection[];
   faq?: FaqItem[];
@@ -87,6 +88,7 @@ const fingerLakes: RegionContent = {
     { title: "Belhurst Castle", kind: "Haunted", blurb: "A stone castle on Seneca Lake that's long been said to be haunted." },
     { title: "Craft beer and spirits", kind: "Breweries + distilleries", blurb: "Breweries, cideries and craft distilleries are mixed in among the vineyards." },
   ],
+  seasonsPhoto: "canadice-fall",
   seasons: [
     { season: "Spring", blurb: "Quiet tasting rooms, bud break in the vines, waterfalls at full roar." },
     { season: "Summer", blurb: "Lake days, patio tastings, outdoor concerts and long evenings." },

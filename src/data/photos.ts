@@ -1,7 +1,9 @@
 // Photo slots. Put a photo in /public/images and set its path here; until then
 // each slot shows an illustrated landscape in its palette. Record the
 // photographer and license for every photo in /public/images/CREDITS.md.
-export type PhotoSlot = { src?: string; alt: string; palette: Palette; position?: string }; // position = CSS object-position for cropping
+export type PhotoSlot = { src?: string; alt: string; palette: Palette; position?: string; credit?: Credit };
+// Attribution for openly licensed photos (e.g. Creative Commons). Shown next to the photo.
+export type Credit = { author: string; source: string; sourceHref: string; license: string; licenseHref: string }; // position = CSS object-position for cropping
 export type Palette = "dusk" | "harvest" | "lake" | "frost" | "forest" | "ember";
 
 export const PHOTOS: Record<string, PhotoSlot> = {
@@ -26,4 +28,17 @@ export const PHOTOS: Record<string, PhotoSlot> = {
   "woman-vineyard": { src: "/images/library/woman-vineyard.jpg", alt: "A woman holding a glass of rose in a vineyard", palette: "harvest" },
   "white-wine-sunny": { src: "/images/library/white-wine-sunny.jpg", alt: "A glass of white wine raised outdoors on a sunny day", palette: "harvest" },
   "red-wine-firepit": { src: "/images/library/red-wine-firepit.jpg", alt: "A glass of red wine beside a glowing fire pit", palette: "ember" },
+  // Wikimedia Commons, CC BY-SA 3.0: attribution required wherever it's shown
+  "canadice-fall": {
+    src: "/images/canadice-lake-fall.jpg",
+    alt: "Canadice Lake in the Finger Lakes, surrounded by fall foliage",
+    palette: "harvest",
+    credit: {
+      author: "VisitFingerLakes",
+      source: "Wikimedia Commons",
+      sourceHref: "https://commons.wikimedia.org/wiki/File:Canadice_Lake_in_the_Finger_Lakes.jpg",
+      license: "CC BY-SA 3.0",
+      licenseHref: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
+  },
 };
