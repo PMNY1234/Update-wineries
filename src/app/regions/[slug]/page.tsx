@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import MapExplorer from "@/components/MapExplorer";
+import IllustratedMap from "@/components/IllustratedMap";
 import Photo from "@/components/Photo";
 import AdSpot from "@/components/AdSpot";
 import Faq from "@/components/Faq";
@@ -91,12 +92,21 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
 
       <div className="mx-auto max-w-7xl space-y-24 px-6 py-20">
         {/* 3. Map */}
-        <section>
-          <Heading eyebrow="Explore the map" title={`Wineries and more in the ${region.name}`} intro="Tap the chips to show or hide wineries, breweries, distilleries, coffee and hikes. Pins are sample data for now." />
-          <div className="mt-8">
-            <MapExplorer places={places} focus={region} height={500} allOn />
-          </div>
-        </section>
+        {slug === "finger-lakes" ? (
+          <section>
+            <Heading eyebrow="The illustrated map" title="Around Seneca Lake" intro="Wineries, yes, plus the towns, breweries, distilleries, pubs, coffee, gorges and a ghost story or two. Tap a number to see why it's worth the stop." />
+            <div className="mt-8">
+              <IllustratedMap />
+            </div>
+          </section>
+        ) : (
+          <section>
+            <Heading eyebrow="Explore the map" title={`Wineries and more in the ${region.name}`} intro="Tap the chips to show or hide wineries, breweries, distilleries, coffee and hikes. Pins are sample data for now." />
+            <div className="mt-8">
+              <MapExplorer places={places} focus={region} height={500} allOn />
+            </div>
+          </section>
+        )}
 
         {/* 4. Wine trails */}
         {c?.trails && (
