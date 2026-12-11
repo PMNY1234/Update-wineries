@@ -53,8 +53,9 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
           <Photo slot={region.slug} priority />
         </div>
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/55 via-transparent to-black/25" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/45 via-black/10 to-transparent" />
         <div className="mx-auto w-full max-w-7xl px-6 pt-40 pb-14 text-white md:pt-28">
-          <p className="eyebrow text-gold">Upstate New York wine region</p>
+          <p className="eyebrow text-[#f5c46b] [text-shadow:0_1px_8px_rgba(0,0,0,0.6)]">Upstate New York wine region</p>
           <h1 className="mt-3 font-display text-5xl font-semibold md:text-7xl">{region.name}</h1>
           <p className="mt-4 max-w-xl text-lg text-white/90 md:text-xl">{c?.whyLove ?? region.tagline}</p>
         </div>
