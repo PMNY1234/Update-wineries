@@ -41,4 +41,7 @@ export const PHOTOS: Record<string, PhotoSlot> = {
       licenseHref: "https://creativecommons.org/licenses/by-sa/3.0/",
     },
   },
+  // Held for later (Colleen, 2026-12-11), not placed yet
+  "vineyard-road-lake-sunset": { src: "/images/library/vineyard-road-lake-sunset.jpg", alt: "A winding road through vineyards above a lake at sunset", palette: "dusk" },
+  "watkins-glen-marina-dusk": { src: "/images/library/watkins-glen-marina-dusk.jpg", alt: "Boats docked at the Seneca Lake marina in Watkins Glen at dusk", palette: "lake" },
 };

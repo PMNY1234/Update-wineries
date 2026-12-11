@@ -18,3 +18,5 @@ Only use photos we own or are licensed to use commercially.
 | library/white-wine-sunny.jpg | Uploaded by Colleen (stock) | [Confirm license] |
 | library/red-wine-firepit.jpg | Uploaded by Colleen (stock) | [Confirm license] |
 | canadice-lake-fall.jpg | "Canadice Lake in the Finger Lakes" by VisitFingerLakes, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Canadice_Lake_in_the_Finger_Lakes.jpg) | CC BY-SA 3.0 (credit shown on page) |
+| library/vineyard-road-lake-sunset.jpg | Uploaded by Colleen (source unknown) | [Confirm source and license] |
+| library/watkins-glen-marina-dusk.jpg | Uploaded by Colleen (stock; "boats docked on serene lake at dusk") | [Confirm license] |
