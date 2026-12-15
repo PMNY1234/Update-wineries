@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import MapExplorer from "@/components/MapExplorer";
-import IllustratedMap from "@/components/IllustratedMap";
+import ExploreSpots from "@/components/ExploreSpots";
+import { SENECA_SPOTS } from "@/data/senecaMap";
 import Photo from "@/components/Photo";
 import AdSpot from "@/components/AdSpot";
 import Faq from "@/components/Faq";
@@ -94,9 +95,9 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
         {/* 3. Map */}
         {slug === "finger-lakes" ? (
           <section>
-            <Heading eyebrow="The illustrated map" title="Around Seneca Lake" intro="Wineries, yes, plus the towns, breweries, distilleries, pubs, coffee, gorges and a ghost story or two. Tap a number to see why it's worth the stop." />
+            <Heading eyebrow="Explore Seneca Lake" title="Wineries and everything around them" intro="The towns, breweries, distilleries, pubs, coffee, gorges and a ghost story or two. Tap a card to find it on the map." />
             <div className="mt-8">
-              <IllustratedMap />
+              <ExploreSpots spots={SENECA_SPOTS} />
             </div>
           </section>
         ) : (

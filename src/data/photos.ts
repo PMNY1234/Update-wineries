@@ -20,6 +20,10 @@ export const PHOTOS: Record<string, PhotoSlot> = {
   "mohawk-valley": { alt: "Mohawk Valley farmland", palette: "forest" },
   "upper-hudson": { alt: "Upper Hudson farmland", palette: "harvest" },
   "ember-hills": { alt: "Hills at dusk", palette: "ember" },
+  // Illustrated stand-ins for spot cards until each place has its own photo
+  "spot-forest": { alt: "Illustrated wooded hills", palette: "forest" },
+  "spot-lake": { alt: "Illustrated lake view", palette: "lake" },
+  "spot-harvest": { alt: "Illustrated golden hills", palette: "harvest" },
   // Lifestyle library (uploaded by Colleen; stock, license to confirm)
   "glass-on-post": { src: "/images/library/glass-on-post.jpg", alt: "A glass of white wine on a post beside the vines", palette: "forest" },
   "glass-sunset-hills": { src: "/images/library/glass-sunset-hills.jpg", alt: "A glass of rose raised against a sunset over the hills", palette: "dusk" },
