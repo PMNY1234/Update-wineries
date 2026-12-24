@@ -3,9 +3,9 @@
 // photographer and license for every photo in /public/images/CREDITS.md.
 import type { SceneName } from "@/components/Scene";
 
-export type PhotoSlot = { src?: string; alt: string; palette: Palette; scene?: SceneName; position?: string; credit?: Credit }; // scene = illustration used until src is set
+export type PhotoSlot = { src?: string; alt: string; palette: Palette; scene?: SceneName; position?: string; credit?: Credit }; // scene = illustration used until src is set; position = CSS object-position for cropping
 // Attribution for openly licensed photos (e.g. Creative Commons). Shown next to the photo.
-export type Credit = { author: string; source: string; sourceHref: string; license: string; licenseHref: string }; // position = CSS object-position for cropping
+export type Credit = { author: string; source: string; sourceHref: string; license: string; licenseHref: string; changes?: string }; // changes = edits we made, which CC licenses ask us to state
 export type Palette = "dusk" | "harvest" | "lake" | "frost" | "forest" | "ember";
 
 export const PHOTOS: Record<string, PhotoSlot> = {
@@ -14,13 +14,100 @@ export const PHOTOS: Record<string, PhotoSlot> = {
   "hero-lake": { src: "/images/hero-lake.jpg", alt: "Vineyard rows running down to a lake", palette: "dusk" },
   "finger-lakes": { src: "/images/finger-lakes-hero-golden.jpg", alt: "Boats docked at the Seneca Lake marina in Watkins Glen at sunset", palette: "lake", position: "center 45%" },
   "white-wine-sunset": { src: "/images/finger-lakes-hero.jpg", alt: "A glass of white wine glowing against a sunset", palette: "dusk", position: "center 22%" },
-  "hudson-valley": { alt: "Hudson Valley hills", palette: "harvest" },
-  "lake-erie": { alt: "Lake Erie grape country", palette: "lake" },
-  niagara: { alt: "Niagara escarpment vineyards", palette: "forest" },
-  "thousand-islands": { alt: "Thousand Islands shoreline", palette: "lake" },
-  "champlain-valley": { alt: "Champlain Valley at dawn", palette: "frost" },
-  "mohawk-valley": { alt: "Mohawk Valley farmland", palette: "forest" },
-  "upper-hudson": { alt: "Upper Hudson farmland", palette: "harvest" },
+  "hudson-valley": {
+    src: "/images/regions/hudson-river.jpg",
+    alt: "The Hudson River and Storm King Mountain seen from Sugarloaf Mountain in Dutchess County",
+    palette: "harvest",
+    position: "center 35%",
+    credit: {
+      author: "Juliancolton",
+      source: "Wikimedia Commons",
+      sourceHref: "https://commons.wikimedia.org/wiki/File:Sugarloaf_Mountain_Dutchess_County_in_summer_5.jpg",
+      license: "CC BY-SA 4.0",
+      licenseHref: "https://creativecommons.org/licenses/by-sa/4.0/",
+    },
+  },
+  "lake-erie": {
+    src: "/images/regions/lake-erie.jpg",
+    alt: "Grapevines under a blue sky in Westfield, in Lake Erie grape country",
+    palette: "lake",
+    position: "center 90%",
+    credit: {
+      author: "Nyttend",
+      source: "Wikimedia Commons",
+      sourceHref: "https://commons.wikimedia.org/wiki/File:Westfield_vineyards_in_October.jpg",
+      license: "Public domain",
+      licenseHref: "https://creativecommons.org/publicdomain/mark/1.0/",
+      changes: "cropped",
+    },
+  },
+  niagara: {
+    src: "/images/regions/niagara.jpg",
+    alt: "The Niagara River running through the Niagara Gorge, seen from Whirlpool State Park",
+    palette: "forest",
+    position: "center 80%",
+    credit: {
+      author: "Andre Carrotflower",
+      source: "Wikimedia Commons",
+      sourceHref: "https://commons.wikimedia.org/wiki/File:Niagara_Gorge_as_seen_from_Whirlpool_State_Park,_Niagara_Falls,_New_York_-_20220409.jpg",
+      license: "CC BY-SA 4.0",
+      licenseHref: "https://creativecommons.org/licenses/by-sa/4.0/",
+      changes: "cropped",
+    },
+  },
+  "thousand-islands": {
+    src: "/images/regions/thousand-islands.jpg",
+    alt: "Boldt Castle on Heart Island in the St. Lawrence River, seen from the air",
+    palette: "lake",
+    position: "center 85%",
+    credit: {
+      author: "Teresa Mitchell",
+      source: "Wikimedia Commons",
+      sourceHref: "https://commons.wikimedia.org/wiki/File:BoldtCastle_aerial.jpg",
+      license: "Public domain",
+      licenseHref: "https://creativecommons.org/publicdomain/mark/1.0/",
+      changes: "cropped",
+    },
+  },
+  "champlain-valley": {
+    src: "/images/regions/champlain-valley.jpg",
+    alt: "The village of Essex on Lake Champlain, with the Adirondacks behind it",
+    palette: "frost",
+    position: "center 60%",
+    credit: {
+      author: "Robert Justin Close",
+      source: "Wikimedia Commons",
+      sourceHref: "https://commons.wikimedia.org/wiki/File:Essex_New_York.jpg",
+      license: "CC BY-SA 4.0",
+      licenseHref: "https://creativecommons.org/licenses/by-sa/4.0/",
+    },
+  },
+  "mohawk-valley": {
+    src: "/images/regions/mohawk-valley.jpg",
+    alt: "Sunrise over Otsego Lake near Cooperstown",
+    palette: "forest",
+    position: "center 60%",
+    credit: {
+      author: "Bruce Tuten",
+      source: "Wikimedia Commons",
+      sourceHref: "https://commons.wikimedia.org/wiki/File:Sunrise_at_New_York.jpg",
+      license: "CC BY 2.0",
+      licenseHref: "https://creativecommons.org/licenses/by/2.0/",
+    },
+  },
+  "upper-hudson": {
+    src: "/images/regions/upper-hudson.jpg",
+    alt: "Rolling farmland with a red barn in Greenwich, Washington County",
+    palette: "harvest",
+    position: "center 75%",
+    credit: {
+      author: "Matt H. Wade (UpstateNYer)",
+      source: "Wikimedia Commons",
+      sourceHref: "https://commons.wikimedia.org/wiki/File:Washington_County_Farm.jpg",
+      license: "CC BY-SA 3.0",
+      licenseHref: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
+  },
   "ember-hills": { alt: "Hills at dusk", palette: "ember" },
   // Illustrated stand-ins for spot cards until each place has its own photo
   "spot-forest": { alt: "Illustrated wooded hills", palette: "forest" },

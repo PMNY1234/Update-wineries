@@ -113,6 +113,11 @@ export default function Home() {
             </article>
           ))}
         </div>
+        <p className="mx-auto flex max-w-7xl flex-wrap gap-x-4 px-6 text-xs text-muted">
+          {lists.map((l) => (
+            <PhotoCredit key={l.slot} slot={l.slot} prefix={`List ${l.n} photo`} />
+          ))}
+        </p>
       </section>
 
       {/* Collections */}
