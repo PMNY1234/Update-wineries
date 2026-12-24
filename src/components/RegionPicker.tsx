@@ -86,7 +86,7 @@ export default function RegionPicker() {
             <h3 className="mt-2 font-display text-3xl font-semibold">{region.name}</h3>
             <p className="mt-2 text-muted">{region.tagline}</p>
             <p className="mt-4 text-sm text-muted">{count} places so far (sample data)</p>
-            <Link href={`/regions/${region.slug}`} className="mt-6 inline-flex min-h-11 items-center justify-center rounded-full bg-lake px-6 pt-0 font-semibold text-white transition-colors hover:bg-lake-dark">
+            <Link href={`/regions/${region.slug}`} className="mt-6 inline-flex min-h-11 items-center justify-center rounded-full bg-lake px-6 py-2 text-center font-semibold text-white transition-colors hover:bg-lake-dark">
               Explore {region.name}
             </Link>
           </div>

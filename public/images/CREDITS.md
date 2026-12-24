@@ -22,6 +22,13 @@ Envato licenses each photo per project, so register every Envato photo below to 
 | library/vineyard-road-lake-sunset.jpg | Envato | Envato subscription; [confirm license registered for this site] |
 | library/watkins-glen-marina-dusk.jpg | Envato ("boats docked on serene lake at dusk") | Envato subscription; [confirm license registered for this site] |
 | finger-lakes-hero-golden.jpg | watkins-glen-marina-dusk.jpg, warm sunset grade (scripts/warm-sunset.py) | Same as watkins-glen-marina-dusk.jpg |
+| regions/hudson-river.jpg | "Sugarloaf Mountain Dutchess County in summer 5" by Juliancolton, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sugarloaf_Mountain_Dutchess_County_in_summer_5.jpg) | CC BY-SA 4.0 (credit shown on page) |
+| regions/lake-erie.jpg | "Westfield vineyards in October" by Nyttend, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Westfield_vineyards_in_October.jpg); cropped | Public domain (credit shown on page) |
+| regions/niagara.jpg | "Niagara Gorge as seen from Whirlpool State Park, Niagara Falls, New York - 20220409" by Andre Carrotflower, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Niagara_Gorge_as_seen_from_Whirlpool_State_Park,_Niagara_Falls,_New_York_-_20220409.jpg); cropped | CC BY-SA 4.0 (credit shown on page) |
+| regions/thousand-islands.jpg | "BoldtCastle aerial" by Teresa Mitchell, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:BoldtCastle_aerial.jpg); cropped | Public domain (credit shown on page) |
+| regions/champlain-valley.jpg | "Essex New York" by Robert Justin Close, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Essex_New_York.jpg) | CC BY-SA 4.0 (credit shown on page) |
+| regions/mohawk-valley.jpg | "Sunrise at New York" by Bruce Tuten, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sunrise_at_New_York.jpg) | CC BY 2.0 (credit shown on page) |
+| regions/upper-hudson.jpg | "Washington County Farm" by Matt H. Wade (UpstateNYer), via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Washington_County_Farm.jpg) | CC BY-SA 3.0 (credit shown on page) |
 
 ## Photos still needed
 

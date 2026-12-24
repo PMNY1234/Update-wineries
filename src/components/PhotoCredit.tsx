@@ -10,6 +10,7 @@ export default function PhotoCredit({ slot, prefix = "Photo", className = "" }: 
       {prefix}: {cr.author},{" "}
       <a href={cr.licenseHref} className="underline" target="_blank" rel="noopener license">{cr.license}</a>, via{" "}
       <a href={cr.sourceHref} className="underline" target="_blank" rel="noopener">{cr.source}</a>
+      {cr.changes && ` (${cr.changes})`}
     </span>
   );
 }
