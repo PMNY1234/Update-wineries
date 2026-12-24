@@ -5,7 +5,7 @@ breweries, distilleries, pubs, coffee shops, downtowns, hikes, haunted getaways 
 
 ## What's here (starter)
 
-- **Homepage** (`src/app/page.tsx`): hero with search, Pick a region (List / Map toggle), featured stories, trending lists, Explore by what you love, events, newsletter.
+- **Homepage** (`src/app/page.tsx`): hero with search, Pick a region (List / Map toggle), "Upstate is..." facts, featured stories, trending lists, Explore by what you love, seasons, events, newsletter.
 - **Region pages** (`/regions/<slug>`): a map and place cards, one static page per region for SEO.
 - **Full map** (`/map`): toggles for every place type; wineries on by default.
 - **Data model** (`src/data/`): `Region`, `Place` and place types. Each place records its `source` (`ai`, `owner` or `sample`) so AI-filled listings can later be claimed by businesses.

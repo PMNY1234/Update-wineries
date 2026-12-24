@@ -1,9 +1,13 @@
 import RegionPicker from "@/components/RegionPicker";
 import Photo from "@/components/Photo";
+import PhotoCredit from "@/components/PhotoCredit";
+import SeasonStrip from "@/components/SeasonStrip";
+import UpstateIs from "@/components/UpstateIs";
+import { UPSTATE_SEASONS } from "@/data/seasons";
 
 const stories = [
   { slot: "glass-on-post", tag: "Hidden gems", title: "[Story headline two]" },
-  { slot: "white-wine-table", tag: "Weekend", title: "[Story headline three]" },
+  { slot: "white-wine-sunny", tag: "Weekend", title: "[Story headline three]" },
   { slot: "glasses-nature", tag: "Winter", title: "[Story headline four]" },
 ];
 const lists = [
@@ -14,12 +18,12 @@ const lists = [
   { slot: "ember-hills", n: "7", title: "[Haunted upstate getaways]" },
 ];
 const collections = [
-  { title: "Lake views", note: "Wineries", color: "bg-lake" },
-  { title: "Cider and mead", note: "Cideries", color: "bg-gold" },
-  { title: "Breweries and pubs", note: "Beer", color: "bg-vine" },
-  { title: "Downtowns worth a stroll", note: "Towns", color: "bg-wine" },
-  { title: "Trails and waterfalls", note: "Hikes", color: "bg-vine" },
-  { title: "Haunted getaways", note: "After dark", color: "bg-ink" },
+  { title: "Lake views", note: "Wineries", slot: "watkins-glen-marina-dusk" },
+  { title: "Cider and mead", note: "Cideries", slot: "love-cider" },
+  { title: "Breweries and pubs", note: "Beer", slot: "love-beer" },
+  { title: "Downtowns worth a stroll", note: "Towns", slot: "love-downtowns" },
+  { title: "Trails and waterfalls", note: "Hikes", slot: "canadice-fall" },
+  { title: "Haunted getaways", note: "After dark", slot: "love-haunted" },
 ];
 
 const Eyebrow = ({ children, className = "text-gold" }: { children: React.ReactNode; className?: string }) => (
@@ -50,6 +54,8 @@ export default function Home() {
       <section id="regions" className="mx-auto max-w-7xl scroll-mt-20 px-6 py-24">
         <RegionPicker />
       </section>
+
+      <UpstateIs />
 
       {/* Stories */}
       <section id="stories" className="scroll-mt-20 bg-paper">
@@ -114,13 +120,29 @@ export default function Home() {
           <p className="mt-4 mb-10 max-w-2xl text-lg text-muted">The wineries come first, but the region is the whole story: breweries, distilleries, pubs, coffee, downtowns, hikes and a few ghosts.</p>
           <div className="grid grid-cols-2 gap-4 md:grid-cols-3">
             {collections.map((c) => (
-              <a key={c.title} href="/map" className={`${c.color} group flex min-h-40 flex-col justify-between rounded-2xl p-6 text-white transition hover:-translate-y-1 hover:shadow-xl`}>
-                <span className="eyebrow text-white/70">{c.note}</span>
-                <span className="font-display text-2xl leading-tight font-semibold">{c.title}</span>
+              <a key={c.title} href="/map" className="group relative isolate flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-2xl p-4 text-white transition hover:-translate-y-1 hover:shadow-xl sm:aspect-[4/3] sm:p-6">
+                <div className="absolute inset-0 -z-10 transition-transform duration-700 group-hover:scale-105">
+                  <Photo slot={c.slot} sizes="(min-width: 1280px) 400px, (min-width: 768px) 33vw, 50vw" />
+                </div>
+                <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
+                <span className="eyebrow text-white/85">{c.note}</span>
+                <span className="mt-1 font-display text-xl leading-tight font-semibold sm:text-2xl">{c.title}</span>
               </a>
             ))}
           </div>
+          <p className="mt-3 flex flex-wrap gap-x-4 text-xs text-muted">
+            {collections.map((c) => (
+              <PhotoCredit key={c.slot} slot={c.slot} prefix={`${c.title} photo`} />
+            ))}
+          </p>
         </div>
+      </section>
+
+      {/* Seasons */}
+      <section id="seasons" className="mx-auto max-w-7xl scroll-mt-20 px-6 py-24">
+        <Eyebrow>All year long</Eyebrow>
+        <h2 className="mt-2 mb-10 font-display text-4xl font-semibold md:text-5xl">There&rsquo;s no off season up here</h2>
+        <SeasonStrip seasons={UPSTATE_SEASONS} />
       </section>
 
       {/* Events */}

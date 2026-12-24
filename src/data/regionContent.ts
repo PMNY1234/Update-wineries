@@ -3,6 +3,7 @@
 // Keep facts general and verifiable. Named winery picks stay placeholders
 // until the AI data pipeline (and later, the wineries themselves) fill them.
 import type { FaqItem } from "@/components/Faq";
+import type { Season } from "@/components/SeasonStrip";
 
 // A lake trail, in our voice. We link out to the official trail site for details
 // (hours, maps, member wineries) so there is nothing here to keep up to date.
@@ -30,8 +31,7 @@ export type RegionContent = {
   trails?: Trail[];
   picks?: Pick[]; // 4 to 6 per region
   beyond?: Feature[];
-  seasons?: { season: string; blurb: string }[];
-  seasonsPhoto?: string; // photo slot shown with "When to go"
+  seasons?: Season[];
   guideTitle?: string;
   guide?: GuideSection[];
   faq?: FaqItem[];
@@ -99,12 +99,11 @@ const fingerLakes: RegionContent = {
     { title: "Belhurst Castle", kind: "Haunted", blurb: "A stone castle on Seneca Lake that's long been said to be haunted." },
     { title: "Craft beer and spirits", kind: "Breweries + distilleries", blurb: "Breweries, cideries and craft distilleries are mixed in among the vineyards." },
   ],
-  seasonsPhoto: "canadice-fall",
   seasons: [
-    { season: "Spring", blurb: "Quiet tasting rooms, bud break in the vines, waterfalls at full roar." },
-    { season: "Summer", blurb: "Lake days, patio tastings, outdoor concerts and long evenings." },
-    { season: "Fall", blurb: "Harvest, foliage and the busiest, happiest time on the trails." },
-    { season: "Winter", blurb: "Cozy tasting rooms, ice wine and trail events like holiday passports." },
+    { season: "Spring", blurb: "Quiet tasting rooms, bud break in the vines, waterfalls at full roar.", photo: "white-wine-table", position: "82% center" },
+    { season: "Summer", blurb: "Lake days, patio tastings, outdoor concerts and long evenings.", photo: "vineyard-road-lake-sunset" },
+    { season: "Fall", blurb: "Harvest, foliage and the busiest, happiest time on the trails.", photo: "canadice-fall", position: "6% center" },
+    { season: "Winter", blurb: "Cozy tasting rooms, ice wine and trail events like holiday passports.", photo: "red-wine-firepit", position: "22% center" },
   ],
   guideTitle: "A first-timer's guide to Finger Lakes wine country",
   guide: [
