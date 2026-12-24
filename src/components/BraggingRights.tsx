@@ -27,9 +27,9 @@ const Laurel = ({ year }: { year: string }) => (
 
 export default function BraggingRights() {
   return (
-    <section id="awards" aria-labelledby="awards-title" className="scroll-mt-20 bg-wine-dark text-white">
+    <section id="awards" aria-labelledby="awards-title" className="scroll-mt-20 bg-lake-dark text-white">
       <div className="mx-auto max-w-7xl px-6 py-14">
-        <h2 id="awards-title" className="text-center font-script text-5xl leading-none text-[#f5c46b] md:text-6xl">Bragging rights</h2>
+        <h2 id="awards-title" className="text-center font-script text-5xl leading-none text-riesling md:text-6xl">Bragging rights</h2>
         <ul className="mt-10 grid gap-x-8 gap-y-7 sm:grid-cols-2 lg:grid-cols-5">
           {AWARDS.map((a) => (
             <li key={a.winner} className="flex items-center gap-5 lg:flex-col lg:items-center lg:gap-4 lg:text-center">
@@ -37,7 +37,7 @@ export default function BraggingRights() {
               <div>
                 <h3 className="font-display text-xl leading-tight font-semibold">{a.winner}</h3>
                 <p className="mt-1.5 text-[15px] leading-snug text-balance text-white/85">{a.award}</p>
-                <a href={a.href} target="_blank" rel="noopener" className="mt-1.5 inline-block text-sm text-[#f5c46b] underline decoration-[#f5c46b]/40 underline-offset-4 hover:decoration-[#f5c46b]">
+                <a href={a.href} target="_blank" rel="noopener" className="mt-1.5 inline-block text-sm text-riesling underline decoration-riesling/40 underline-offset-4 hover:decoration-riesling">
                   <span className="sr-only">{a.year}, </span>{a.by}
                 </a>
               </div>

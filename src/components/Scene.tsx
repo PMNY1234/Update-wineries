@@ -88,7 +88,7 @@ const SCENES: Record<SceneName, React.ReactNode> = {
       <path d="M0 0h800v140H0Z" fill="#c9808a" opacity=".55" />
       <path d="M0 220c200-70 380-30 520-50s200 0 280 20v180H0Z" fill="#8a5a68" />
       <Shop x={92} w={132} h={196} wall="#8c3b32" trim="#5e241f" awning="#2f4a3a" />
-      <Shop x={224} w={118} h={244} wall="#d9b98a" trim="#8d6a3e" awning="#6b1f2e" />
+      <Shop x={224} w={118} h={244} wall="#d9b98a" trim="#8d6a3e" awning="#6f8a4a" />
       <g>
         <path d="M356 360V150h76v210Z" fill="#7b5562" />
         <path d="M348 150h92l-46-74Z" fill="#4c3340" />

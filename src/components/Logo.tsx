@@ -2,7 +2,7 @@ import { SITE_NAME } from "@/data/site";
 
 // Grape-cluster mark plus wordmark. `light` is for dark backgrounds.
 export default function Logo({ light = false }: { light?: boolean }) {
-  const grape = light ? "#f5c46b" : "#6b1f2e";
+  const grape = light ? "#f5c46b" : "#c4933a";
   const leaf = light ? "#9fbf8a" : "#2f4a3a";
   return (
     <span className="inline-flex items-center gap-2.5">
@@ -17,7 +17,7 @@ export default function Logo({ light = false }: { light?: boolean }) {
           <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r="3.6" fill={grape} />
         ))}
       </svg>
-      <span className={`font-display text-2xl leading-none font-semibold tracking-tight ${light ? "text-white" : "text-wine"}`}>
+      <span className={`font-display text-2xl leading-none font-semibold tracking-tight ${light ? "text-white" : "text-lake"}`}>
         {SITE_NAME}
       </span>
     </span>

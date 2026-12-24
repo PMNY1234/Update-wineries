@@ -45,14 +45,14 @@ export const SENECA_SPOTS: Spot[] = [
 
 // One color per kind of place, tuned to the site palette.
 export const SPOT_COLORS: Record<PlaceType, string> = {
-  winery: "#6b1f2e",
+  winery: "#1b4b6b",
   cidery: "#b4493a",
-  brewery: "#c4933a",
+  brewery: "#9a6b12",
   distillery: "#6a4a86",
-  pub: "#1f6f6b",
+  pub: "#1f7f78",
   coffee: "#7a5230",
   downtown: "#1f1a17",
-  hike: "#2f4a3a",
+  hike: "#3f6b45",
   haunted: "#4b4453",
 };
 

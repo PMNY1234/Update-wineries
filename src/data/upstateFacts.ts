@@ -19,7 +19,7 @@ export const UPSTATE_FACTS: UpstateFact[] = [
     big: "140+",
     script: "wineries on the Finger Lakes",
     note: "And that's just one of our eight regions.",
-    tone: "bg-wine text-white",
+    tone: "bg-lake text-white",
     wide: true,
     source: {
       label: "Finger Lakes wineries: New York State Governor's Office, 2025",
@@ -31,7 +31,7 @@ export const UPSTATE_FACTS: UpstateFact[] = [
     big: "215 ft",
     script: "of waterfall",
     note: "Taughannock Falls drops farther than Niagara.",
-    tone: "bg-lake text-white",
+    tone: "bg-[#35707f] text-white",
     source: { label: "Taughannock Falls: America's State Parks", href: "https://www.americasstateparks.org/state-park/taughannock-falls/" },
   },
   {
@@ -47,7 +47,7 @@ export const UPSTATE_FACTS: UpstateFact[] = [
     big: "1839",
     script: "a very good year",
     note: "First vintage at Brotherhood, America's oldest winery, in Washingtonville.",
-    tone: "bg-[#ecd9b0] text-wine-dark",
+    tone: "bg-[#ecd9b0] text-lake-dark",
     source: {
       label: "Brotherhood Winery: News 12 Hudson Valley",
       href: "https://hudsonvalley.news12.com/brotherhood-winery-values-memories-made-as-the-countrys-oldest-continually-operating-winery",
