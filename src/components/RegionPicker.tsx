@@ -18,7 +18,7 @@ export default function RegionPicker() {
       type="button"
       aria-pressed={view === v}
       onClick={() => setView(v)}
-      className={`min-h-11 rounded-full px-6 text-sm font-semibold transition-colors ${view === v ? "bg-wine text-white" : "text-wine hover:bg-wine/10"}`}
+      className={`min-h-11 rounded-full px-6 text-sm font-semibold transition-colors ${view === v ? "bg-lake text-white" : "text-lake hover:bg-lake/10"}`}
     >
       {label}
     </button>
@@ -28,10 +28,10 @@ export default function RegionPicker() {
     <div>
       <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="eyebrow text-gold">Eight regions, one love</p>
+          <p className="eyebrow text-gold-dark">Eight regions, one love</p>
           <h2 className="mt-2 font-display text-4xl font-semibold md:text-5xl">Pick a region</h2>
         </div>
-        <div role="group" aria-label="View regions as" className="flex rounded-full border border-wine/30 bg-paper p-1">
+        <div role="group" aria-label="View regions as" className="flex rounded-full border border-lake/30 bg-straw p-1">
           {tab("list", "List")}
           {tab("map", "Map")}
         </div>
@@ -47,7 +47,7 @@ export default function RegionPicker() {
                   onClick={() => setPicked(r.slug)}
                   aria-pressed={r.slug === picked}
                   className={`group relative aspect-[4/5] overflow-hidden rounded-2xl text-left shadow-sm ring-offset-4 ring-offset-cream transition ${
-                    r.slug === picked ? "ring-2 ring-wine" : "hover:-translate-y-1 hover:shadow-lg"
+                    r.slug === picked ? "ring-2 ring-lake" : "hover:-translate-y-1 hover:shadow-lg"
                   }`}
                 >
                   <div className="absolute inset-0 transition-transform duration-500 group-hover:scale-105">
@@ -74,7 +74,7 @@ export default function RegionPicker() {
             <h3 className="mt-2 font-display text-3xl font-semibold">{region.name}</h3>
             <p className="mt-2 text-muted">{region.tagline}</p>
             <p className="mt-4 text-sm text-muted">{count} places so far (sample data)</p>
-            <Link href={`/regions/${region.slug}`} className="mt-6 inline-flex min-h-11 items-center justify-center rounded-full bg-wine px-6 pt-0 font-semibold text-white transition-colors hover:bg-wine-dark">
+            <Link href={`/regions/${region.slug}`} className="mt-6 inline-flex min-h-11 items-center justify-center rounded-full bg-lake px-6 pt-0 font-semibold text-white transition-colors hover:bg-lake-dark">
               Explore {region.name}
             </Link>
           </div>

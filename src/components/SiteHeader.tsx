@@ -42,7 +42,7 @@ export default function SiteHeader() {
         </Link>
         <nav aria-label="Main" className="flex flex-wrap gap-6 text-[15px] font-medium">
           {nav.map((n) => (
-            <Link key={n.href} href={n.href} className={`transition-colors ${clear ? "hover:text-[#f5c46b]" : "hover:text-wine"}`}>
+            <Link key={n.href} href={n.href} className={`transition-colors ${clear ? "hover:text-riesling" : "hover:text-lake"}`}>
               {n.label}
             </Link>
           ))}

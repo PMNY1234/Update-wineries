@@ -13,7 +13,7 @@ export default function Faq({ items }: { items: FaqItem[] }) {
         <details key={f.q} className="group p-6">
           <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-xl font-semibold">
             {f.q}
-            <span aria-hidden="true" className="text-2xl text-wine transition group-open:rotate-45">+</span>
+            <span aria-hidden="true" className="text-2xl text-lake transition group-open:rotate-45">+</span>
           </summary>
           <p className="mt-3 leading-relaxed text-muted">{f.a}</p>
         </details>

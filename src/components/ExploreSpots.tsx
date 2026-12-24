@@ -24,7 +24,7 @@ const ICONS: Record<Amenity, string> = {
 
 function AmenityIcon({ a }: { a: Amenity }) {
   return (
-    <span title={AMENITY_LABELS[a]} className="grid h-8 w-8 place-items-center rounded-full bg-paper text-ink/70">
+    <span title={AMENITY_LABELS[a]} className="grid h-8 w-8 place-items-center rounded-full bg-straw text-ink/70">
       <svg viewBox="0 0 24 24" width={16} height={16} fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <path d={ICONS[a]} />
       </svg>
@@ -38,11 +38,11 @@ function Card({ s, active, onPick }: { s: Spot; active: boolean; onPick: () => v
   const color = SPOT_COLORS[s.type];
   return (
     <article
-      className={`flex flex-row overflow-hidden rounded-2xl border sm:flex-col bg-white shadow-sm transition ${active ? "ring-2 ring-wine" : ""} ${s.featured ? "border-gold" : "border-line"}`}
+      className={`flex flex-row overflow-hidden rounded-2xl border sm:flex-col bg-white shadow-sm transition ${active ? "ring-2 ring-lake" : ""} ${s.featured ? "border-gold" : "border-line"}`}
     >
       <button type="button" onClick={onPick} className="relative block w-28 shrink-0 text-left sm:h-40 sm:w-auto" aria-label={`Show ${s.name} on the map`}>
         <Photo slot={s.photo} sizes="(min-width:1280px) 22vw, (min-width:640px) 45vw, 100vw" />
-        {s.featured && <span className="absolute top-2 left-2 rounded-full bg-gold px-2 py-0.5 text-[11px] sm:top-3 sm:left-3 sm:px-3 sm:py-1 sm:text-xs font-semibold text-white shadow">&#9733; Featured</span>}
+        {s.featured && <span className="absolute top-2 left-2 rounded-full bg-gold px-2 py-0.5 text-[11px] sm:top-3 sm:left-3 sm:px-3 sm:py-1 sm:text-xs font-semibold text-ink shadow">&#9733; Featured</span>}
         {s.sample && <span className="absolute bottom-2 left-2 rounded-full bg-white/90 px-2 py-0.5 text-[11px] sm:top-3 sm:right-3 sm:bottom-auto sm:left-auto sm:px-3 sm:py-1 sm:text-xs font-semibold text-muted">Sample</span>}
       </button>
       <div className="flex min-w-0 flex-1 flex-col p-3 sm:p-4">
@@ -59,13 +59,13 @@ function Card({ s, active, onPick }: { s: Spot; active: boolean; onPick: () => v
               onPick();
             }}
             aria-expanded={open}
-            className="ml-auto min-h-9 rounded-full bg-wine px-4 text-xs font-semibold tracking-wide text-white uppercase hover:bg-wine-dark"
+            className="ml-auto min-h-9 rounded-full bg-lake px-4 text-xs font-semibold tracking-wide text-white uppercase hover:bg-lake-dark"
           >
             {open ? "Less" : "Details"}
           </button>
         </div>
         {open && s.website && (
-          <a href={s.website} target="_blank" rel="noopener" className="mt-3 text-sm font-semibold text-wine hover:underline">
+          <a href={s.website} target="_blank" rel="noopener" className="mt-3 text-sm font-semibold text-lake hover:underline">
             Visit their website <span aria-hidden="true">&#8599;</span>
           </a>
         )}
@@ -98,7 +98,7 @@ export default function ExploreSpots({ spots }: { spots: Spot[] }) {
             type="button"
             aria-pressed={on === t}
             onClick={() => setOn(t)}
-            className={`inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border px-4 text-sm font-semibold whitespace-nowrap ${on === t ? "border-wine bg-wine text-white" : "border-line bg-white hover:border-wine"}`}
+            className={`inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border px-4 text-sm font-semibold whitespace-nowrap ${on === t ? "border-lake bg-lake text-white" : "border-line bg-white hover:border-lake"}`}
           >
             {t !== "all" && <span className="h-2.5 w-2.5 rounded-full ring-1 ring-white" style={{ background: SPOT_COLORS[t] }} />}
             {t === "all" ? "Everything" : SPOT_LABELS[t]}
@@ -120,7 +120,7 @@ export default function ExploreSpots({ spots }: { spots: Spot[] }) {
           <a href="mailto:[contact email]" className="flex flex-col justify-center rounded-2xl border border-dashed border-gold bg-gold/5 p-6 text-sm">
             <span className="font-display text-lg font-semibold text-ink">Own a business near the lake?</span>
             <span className="mt-1 text-muted">Get a featured card at the top of this list and a gold pin on the map.</span>
-            <span className="mt-3 font-semibold text-wine">Get in touch &rarr;</span>
+            <span className="mt-3 font-semibold text-lake">Get in touch &rarr;</span>
           </a>
         </div>
       </div>

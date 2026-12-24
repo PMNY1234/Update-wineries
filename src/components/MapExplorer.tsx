@@ -28,7 +28,7 @@ export default function MapExplorer({ places = PLACES, focus, height = 560, allO
             type="button"
             aria-pressed={on.has(t)}
             onClick={() => toggle(t)}
-            className={`min-h-11 rounded-full border px-4 text-sm font-semibold ${on.has(t) ? "border-wine bg-wine text-white" : "border-line bg-white hover:border-wine"}`}
+            className={`min-h-11 rounded-full border px-4 text-sm font-semibold ${on.has(t) ? "border-lake bg-lake text-white" : "border-line bg-white hover:border-lake"}`}
           >
             {PLACE_TYPES[t]}
           </button>

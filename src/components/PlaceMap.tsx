@@ -43,7 +43,7 @@ export default function PlaceMap({ places, regions = [], focus, onPickRegion, he
           key={r.slug}
           center={r.center}
           radius={focus?.slug === r.slug ? 18 : 14}
-          pathOptions={{ color: "#5c1f2b", fillColor: "#5c1f2b", fillOpacity: focus?.slug === r.slug ? 0.6 : 0.25 }}
+          pathOptions={{ color: "#1b4b6b", fillColor: "#1b4b6b", fillOpacity: focus?.slug === r.slug ? 0.6 : 0.25 }}
           eventHandlers={{ click: () => onPickRegion?.(r.slug) }}
         >
           <Popup>{r.name}</Popup>
@@ -54,7 +54,7 @@ export default function PlaceMap({ places, regions = [], focus, onPickRegion, he
           key={p.slug}
           center={p.location}
           radius={6}
-          pathOptions={{ color: p.type === "winery" ? "#5c1f2b" : "#3b5b7a", fillOpacity: 0.9 }}
+          pathOptions={{ color: p.type === "winery" ? "#1b4b6b" : "#b4702a", fillOpacity: 0.9 }}
         >
           <Popup>
             <strong>{p.name}</strong>

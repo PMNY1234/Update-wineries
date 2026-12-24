@@ -7,7 +7,7 @@ const sources = [...new Map(UPSTATE_FACTS.map((f) => [f.source.label, f.source])
 export default function UpstateIs() {
   return (
     <section id="upstate-is" aria-labelledby="upstate-is-title" className="mx-auto max-w-7xl scroll-mt-20 px-6 py-24">
-      <h2 id="upstate-is-title" className="text-center font-script text-7xl leading-none text-wine md:text-9xl">
+      <h2 id="upstate-is-title" className="text-center font-script text-7xl leading-none text-lake md:text-9xl">
         Upstate is&hellip;
       </h2>
       <ul className="mt-12 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5">
@@ -24,11 +24,11 @@ export default function UpstateIs() {
         ))}
       </ul>
       <details className="mt-8 text-center text-sm text-muted">
-        <summary className="cursor-pointer font-medium hover:text-wine">Where these facts come from</summary>
+        <summary className="cursor-pointer font-medium hover:text-lake">Where these facts come from</summary>
         <ul className="mt-3 space-y-1">
           {sources.map((s) => (
             <li key={s.label}>
-              <a href={s.href} target="_blank" rel="noopener" className="underline hover:text-wine">{s.label}</a>
+              <a href={s.href} target="_blank" rel="noopener" className="underline hover:text-lake">{s.label}</a>
             </li>
           ))}
         </ul>

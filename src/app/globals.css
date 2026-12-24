@@ -2,15 +2,16 @@
 
 @theme inline {
   --color-cream: #ffffff;
-  --color-paper: #f7f6f4;
+  --color-straw: #fbf5e2; /* soft section backgrounds */
   --color-ink: #1f1a17;
   --color-muted: #6b625b;
   --color-line: #e7e4df;
-  --color-wine: #6b1f2e;
-  --color-wine-dark: #4a1420;
+  --color-lake: #1b4b6b; /* main color: buttons, links, bands */
+  --color-lake-dark: #10324a;
   --color-vine: #2f4a3a;
-  --color-gold: #c4933a;
-  --color-lake: #2e5d7a;
+  --color-gold: #c4933a; /* fills, borders and art; too light for text on white */
+  --color-gold-dark: #8a6010; /* gold text on white or straw */
+  --color-riesling: #f5c46b; /* gold text on photos and dark colors */
   --font-sans: var(--font-inter);
   --font-display: var(--font-fraunces);
   --font-script: var(--font-yellowtail);

@@ -27,7 +27,7 @@ const collections = [
   { title: "Haunted getaways", note: "After dark", slot: "love-haunted" },
 ];
 
-const Eyebrow = ({ children, className = "text-gold" }: { children: React.ReactNode; className?: string }) => (
+const Eyebrow = ({ children, className = "text-gold-dark" }: { children: React.ReactNode; className?: string }) => (
   <p className={`eyebrow ${className}`}>{children}</p>
 );
 
@@ -44,7 +44,7 @@ export default function Home() {
         <div className="mx-auto w-full max-w-7xl px-6 pt-32 pb-24 md:pt-20 md:pb-40">
           <Eyebrow className="text-white/90">Upstate New York wine country</Eyebrow>
           <h1 className="mt-4 max-w-5xl font-display text-6xl leading-[0.98] font-bold tracking-tight text-white drop-shadow-[0_2px_24px_rgba(42,22,12,0.45)] md:text-8xl">
-            Home of <span className="text-[#f5c46b] italic">America&rsquo;s Best Wine Region</span>
+            Home of <span className="text-riesling italic">America&rsquo;s Best Wine Region</span>
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-white/90 md:text-xl">For the love of wine, discovery, and Upstate NY, one glass at a time.</p>
           <p className="mt-6 text-sm text-white/70">The Finger Lakes: Wine Enthusiast&rsquo;s 2025 American Wine Region of the Year.</p>
@@ -61,7 +61,7 @@ export default function Home() {
       <BraggingRights />
 
       {/* Stories */}
-      <section id="stories" className="scroll-mt-20 bg-paper">
+      <section id="stories" className="scroll-mt-20 bg-straw">
         <div className="mx-auto max-w-7xl px-6 py-24">
           <Eyebrow>Fresh every day</Eyebrow>
           <h2 className="mt-2 mb-10 font-display text-4xl font-semibold md:text-5xl">Featured stories</h2>
@@ -71,9 +71,9 @@ export default function Home() {
                 <div className="absolute inset-0 transition-transform duration-700 group-hover:scale-105">
                   <Photo slot="woman-vineyard" sizes="(min-width: 1024px) 720px, 100vw" />
                 </div>
-                <span className="eyebrow absolute top-4 left-4 rounded-full bg-white/90 px-3 py-1.5 text-wine">The lead</span>
+                <span className="eyebrow absolute top-4 left-4 rounded-full bg-white/90 px-3 py-1.5 text-lake">The lead</span>
               </div>
-              <h3 className="mt-5 font-display text-3xl leading-tight font-semibold group-hover:text-wine">[Lead story headline]</h3>
+              <h3 className="mt-5 font-display text-3xl leading-tight font-semibold group-hover:text-lake">[Lead story headline]</h3>
               <p className="mt-2 text-muted">[Author] · [Date]</p>
             </article>
             <div className="flex flex-col gap-6 lg:col-span-2">
@@ -83,8 +83,8 @@ export default function Home() {
                     <Photo slot={s.slot} sizes="144px" />
                   </div>
                   <div>
-                    <Eyebrow className="text-wine">{s.tag}</Eyebrow>
-                    <h3 className="mt-1 font-display text-xl leading-snug font-semibold group-hover:text-wine">{s.title}</h3>
+                    <Eyebrow className="text-lake">{s.tag}</Eyebrow>
+                    <h3 className="mt-1 font-display text-xl leading-snug font-semibold group-hover:text-lake">{s.title}</h3>
                   </div>
                 </article>
               ))}
@@ -107,7 +107,7 @@ export default function Home() {
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
               <div className="absolute inset-x-5 bottom-5 text-white">
-                <p className="font-display text-6xl leading-none font-semibold text-gold">{l.n}</p>
+                <p className="font-display text-6xl leading-none font-semibold text-riesling">{l.n}</p>
                 <h3 className="mt-2 font-display text-xl leading-snug font-semibold">{l.title}</h3>
               </div>
             </article>
@@ -116,7 +116,7 @@ export default function Home() {
       </section>
 
       {/* Collections */}
-      <section id="collections" className="scroll-mt-20 bg-paper">
+      <section id="collections" className="scroll-mt-20 bg-straw">
         <div className="mx-auto max-w-7xl px-6 py-24">
           <Eyebrow>More than wine</Eyebrow>
           <h2 className="mt-2 font-display text-4xl font-semibold md:text-5xl">Explore by what you love</h2>
@@ -160,15 +160,15 @@ export default function Home() {
         <div className="absolute inset-0 -z-10">
           <Photo slot="hero-lake" sizes="100vw" />
         </div>
-        <div className="absolute inset-0 -z-10 bg-wine-dark/85" />
+        <div className="absolute inset-0 -z-10 bg-lake-dark/85" />
         <div className="mx-auto max-w-2xl px-6 py-24 text-center text-white">
-          <Eyebrow>Every Thursday</Eyebrow>
+          <Eyebrow className="text-riesling">Every Thursday</Eyebrow>
           <h2 className="mt-3 font-display text-4xl font-semibold md:text-5xl">[Newsletter name]</h2>
           <p className="mt-4 text-white/80">[One line on what subscribers get each week.]</p>
           <form className="mx-auto mt-8 flex max-w-md flex-wrap gap-2 rounded-3xl sm:rounded-full bg-white p-2">
             <label htmlFor="em" className="sr-only">Email</label>
             <input id="em" type="email" placeholder="Your email" className="min-h-12 flex-[1_1_200px] rounded-full bg-transparent px-5 text-ink outline-none" />
-            <button type="button" className="min-h-12 rounded-full bg-wine px-7 font-semibold text-white">Subscribe</button>
+            <button type="button" className="min-h-12 rounded-full bg-lake px-7 font-semibold text-white">Subscribe</button>
           </form>
         </div>
       </section>

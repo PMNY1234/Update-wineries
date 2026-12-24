@@ -2,10 +2,10 @@ import { MAP_SIZE, STATE_PATH, COUNTY_PATHS, REGION_SHAPES } from "@/data/region
 import { REGIONS } from "@/data/regions";
 
 export const REGION_COLORS: Record<string, string> = {
-  "finger-lakes": "#7a2e3e",
+  "finger-lakes": "#1b4b6b",
   "hudson-valley": "#b8862f",
-  "lake-erie": "#2e5d7a",
-  niagara: "#55699e",
+  "lake-erie": "#7f944a",
+  niagara: "#8a7dba",
   "thousand-islands": "#3d7a80",
   "champlain-valley": "#4f7a4a",
   "upper-hudson": "#83557f",
