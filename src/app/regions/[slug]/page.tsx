@@ -5,11 +5,11 @@ import ExploreSpots from "@/components/ExploreSpots";
 import { SENECA_SPOTS } from "@/data/senecaMap";
 import Photo from "@/components/Photo";
 import AdSpot from "@/components/AdSpot";
+import SeasonStrip from "@/components/SeasonStrip";
 import Faq from "@/components/Faq";
 import { REGIONS, getRegion } from "@/data/regions";
 import { placesInRegion } from "@/data/places";
 import { getRegionContent } from "@/data/regionContent";
-import { PHOTOS } from "@/data/photos";
 
 export function generateStaticParams() {
   return REGIONS.map((r) => ({ slug: r.slug }));
@@ -190,37 +190,31 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
           </section>
         )}
 
-        {/* 8 + 9. Events/seasons with sponsor box */}
+        {/* 8. Seasons */}
+        {c?.seasons && (
+          <section>
+            <Heading eyebrow="Seasons" title="When to go" />
+            <div className="mt-8">
+              <SeasonStrip seasons={c.seasons} />
+            </div>
+          </section>
+        )}
+
+        {/* 9 + 10. Related stories with sponsor box */}
         <section className="grid gap-10 lg:grid-cols-[1fr_340px]">
           <div>
-            <Heading eyebrow="Seasons" title="When to go" />
-            {c?.seasonsPhoto && (
-              <figure className="mt-8">
-                <div className="relative h-64 overflow-hidden rounded-2xl md:h-80">
-                  <Photo slot={c.seasonsPhoto} sizes="(min-width:1024px) 66vw, 100vw" />
-                </div>
-                {PHOTOS[c.seasonsPhoto]?.credit && (() => {
-                  const cr = PHOTOS[c.seasonsPhoto!].credit!;
-                  return (
-                    <figcaption className="mt-2 text-xs text-muted">
-                      Photo: {cr.author},{" "}
-                      <a href={cr.licenseHref} className="underline" target="_blank" rel="noopener license">{cr.license}</a>, via{" "}
-                      <a href={cr.sourceHref} className="underline" target="_blank" rel="noopener">{cr.source}</a>
-                    </figcaption>
-                  );
-                })()}
-              </figure>
-            )}
-            {c?.seasons && (
-              <div className="mt-8 grid gap-4 sm:grid-cols-2">
-                {c.seasons.map((s) => (
-                  <div key={s.season} className="rounded-2xl border border-line bg-white p-5">
-                    <p className="font-display text-lg font-semibold text-wine">{s.season}</p>
-                    <p className="mt-1 text-sm text-muted">{s.blurb}</p>
+            <Heading eyebrow="Stories" title={`More from the ${region.name}`} />
+            <div className="mt-8 grid gap-6 md:grid-cols-3">
+              {["red-wine-firepit", "woman-vineyard", "white-wine-table"].map((slot) => (
+                <article key={slot} className="group">
+                  <div className="relative h-56 overflow-hidden rounded-2xl">
+                    <Photo slot={slot} sizes="(min-width:768px) 33vw, 100vw" />
                   </div>
-                ))}
-              </div>
-            )}
+                  <p className="mt-4 eyebrow text-wine">[Category]</p>
+                  <h3 className="mt-1 font-display text-xl font-semibold">[Story headline]</h3>
+                </article>
+              ))}
+            </div>
           </div>
           <AdSpot
             slot={`${slug}-box`}
@@ -233,22 +227,6 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
               href: "mailto:[contact email]",
             }}
           />
-        </section>
-
-        {/* 10. Related stories */}
-        <section>
-          <Heading eyebrow="Stories" title={`More from the ${region.name}`} />
-          <div className="mt-8 grid gap-6 md:grid-cols-3">
-            {["red-wine-firepit", "woman-vineyard", "white-wine-table"].map((slot) => (
-              <article key={slot} className="group">
-                <div className="relative h-56 overflow-hidden rounded-2xl">
-                  <Photo slot={slot} sizes="(min-width:768px) 33vw, 100vw" />
-                </div>
-                <p className="mt-4 eyebrow text-wine">[Category]</p>
-                <h3 className="mt-1 font-display text-xl font-semibold">[Story headline]</h3>
-              </article>
-            ))}
-          </div>
         </section>
 
         {/* SEO: long-form guide + FAQ */}

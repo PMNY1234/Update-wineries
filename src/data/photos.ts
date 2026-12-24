@@ -1,7 +1,9 @@
 // Photo slots. Put a photo in /public/images and set its path here; until then
 // each slot shows an illustrated landscape in its palette. Record the
 // photographer and license for every photo in /public/images/CREDITS.md.
-export type PhotoSlot = { src?: string; alt: string; palette: Palette; position?: string; credit?: Credit };
+import type { SceneName } from "@/components/Scene";
+
+export type PhotoSlot = { src?: string; alt: string; palette: Palette; scene?: SceneName; position?: string; credit?: Credit }; // scene = illustration used until src is set
 // Attribution for openly licensed photos (e.g. Creative Commons). Shown next to the photo.
 export type Credit = { author: string; source: string; sourceHref: string; license: string; licenseHref: string }; // position = CSS object-position for cropping
 export type Palette = "dusk" | "harvest" | "lake" | "frost" | "forest" | "ember";
@@ -24,6 +26,11 @@ export const PHOTOS: Record<string, PhotoSlot> = {
   "spot-forest": { alt: "Illustrated wooded hills", palette: "forest" },
   "spot-lake": { alt: "Illustrated lake view", palette: "lake" },
   "spot-harvest": { alt: "Illustrated golden hills", palette: "harvest" },
+  // "Explore by what you love" tiles still waiting for a photo. Set src and the photo replaces the illustration.
+  "love-cider": { alt: "Illustrated apple orchard", palette: "harvest", scene: "orchard" },
+  "love-beer": { alt: "Illustrated pub bar with three pints", palette: "ember", scene: "pub" },
+  "love-downtowns": { alt: "Illustrated small-town main street at dusk", palette: "dusk", scene: "downtown" },
+  "love-haunted": { alt: "Illustrated haunted mansion under a full moon", palette: "dusk", scene: "haunted" },
   // Lifestyle library (uploaded by Colleen; stock, license to confirm)
   "glass-on-post": { src: "/images/library/glass-on-post.jpg", alt: "A glass of white wine on a post beside the vines", palette: "forest" },
   "glass-sunset-hills": { src: "/images/library/glass-sunset-hills.jpg", alt: "A glass of rose raised against a sunset over the hills", palette: "dusk" },
@@ -46,7 +53,6 @@ export const PHOTOS: Record<string, PhotoSlot> = {
       licenseHref: "https://creativecommons.org/licenses/by-sa/3.0/",
     },
   },
-  // Held for later (Colleen, 2026-12-11), not placed yet
   "vineyard-road-lake-sunset": { src: "/images/library/vineyard-road-lake-sunset.jpg", alt: "A winding road through vineyards above a lake at sunset", palette: "dusk" },
   "watkins-glen-marina-dusk": { src: "/images/library/watkins-glen-marina-dusk.jpg", alt: "Boats docked at the Seneca Lake marina in Watkins Glen at dusk", palette: "lake" },
 };

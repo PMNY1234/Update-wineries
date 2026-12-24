@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Inter } from "next/font/google";
+import { Fraunces, Inter, Yellowtail } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 import Logo from "@/components/Logo";
@@ -8,6 +8,8 @@ import { SITE_NAME, SITE_TAGLINE } from "@/data/site";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], axes: ["SOFT", "opsz"] });
+// Sign-painter script, for hand-lettered accents only
+const yellowtail = Yellowtail({ variable: "--font-yellowtail", subsets: ["latin"], weight: "400", preload: false });
 
 export const metadata: Metadata = {
   title: { default: `${SITE_NAME}: ${SITE_TAGLINE}`, template: `%s | ${SITE_NAME}` },
@@ -18,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${inter.variable} ${fraunces.variable} antialiased`}>
+    <html lang="en" className={`${inter.variable} ${fraunces.variable} ${yellowtail.variable} antialiased`}>
       <body className="flex min-h-screen flex-col font-sans">
         <SiteHeader />
         <main className="flex-1">{children}</main>

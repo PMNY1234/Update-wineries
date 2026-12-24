@@ -21,3 +21,9 @@ Only use photos we own or are licensed to use commercially.
 | library/vineyard-road-lake-sunset.jpg | Uploaded by Colleen (source unknown) | [Confirm source and license] |
 | library/watkins-glen-marina-dusk.jpg | Uploaded by Colleen (stock; "boats docked on serene lake at dusk") | [Confirm license] |
 | finger-lakes-hero-golden.jpg | watkins-glen-marina-dusk.jpg, warm sunset grade (scripts/warm-sunset.py) | [Confirm license] |
+
+## Photos still needed
+
+These homepage tiles show our own illustration (`src/components/Scene.tsx`) until a photo is added:
+cider or orchard, brewery or pub, a downtown, a haunted inn. Also wanted: a waterfall or gorge trail,
+a spring vineyard and a snowy vineyard, to replace the stand-ins in "Trails and waterfalls" and the season strips.
