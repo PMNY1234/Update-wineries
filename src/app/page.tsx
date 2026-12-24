@@ -1,4 +1,5 @@
 import RegionPicker from "@/components/RegionPicker";
+import BraggingRights from "@/components/BraggingRights";
 import Photo from "@/components/Photo";
 import PhotoCredit from "@/components/PhotoCredit";
 import SeasonStrip from "@/components/SeasonStrip";
@@ -56,6 +57,8 @@ export default function Home() {
       </section>
 
       <UpstateIs />
+
+      <BraggingRights />
 
       {/* Stories */}
       <section id="stories" className="scroll-mt-20 bg-paper">

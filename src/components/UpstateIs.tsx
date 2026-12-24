@@ -23,18 +23,6 @@ export default function UpstateIs() {
           </li>
         ))}
       </ul>
-      <p className="mx-auto mt-12 max-w-4xl text-center font-display text-2xl leading-snug font-semibold text-balance md:text-4xl">
-        And home to Wine Enthusiast&rsquo;s{" "}
-        <a
-          href="https://www.governor.ny.gov/news/cheers-new-york-state-governor-hochul-congratulates-finger-lakes-wine-region-named-2025"
-          target="_blank"
-          rel="noopener"
-          className="text-wine underline decoration-gold decoration-2 underline-offset-4"
-        >
-          2025 American Wine Region of the Year
-        </a>
-        , the Finger Lakes.
-      </p>
       <details className="mt-8 text-center text-sm text-muted">
         <summary className="cursor-pointer font-medium hover:text-wine">Where these facts come from</summary>
         <ul className="mt-3 space-y-1">
