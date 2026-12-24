@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import RegionMap from "./RegionMap";
 import Photo from "./Photo";
+import PhotoCredit from "./PhotoCredit";
 import { REGIONS } from "@/data/regions";
 import { placesInRegion } from "@/data/places";
 
@@ -57,6 +58,11 @@ export default function RegionPicker() {
                   <span className="absolute inset-x-4 bottom-4 font-display text-xl leading-tight font-semibold text-white">{r.name}</span>
                 </button>
               ))}
+              <p className="col-span-full flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted empty:hidden">
+                {REGIONS.map((r) => (
+                  <PhotoCredit key={r.slug} slot={r.slug} prefix={`${r.name} photo`} />
+                ))}
+              </p>
             </div>
           ) : (
             <div className="rounded-2xl border border-line bg-white p-4 shadow-[0_8px_30px_rgba(31,26,23,0.08)] md:p-8">
@@ -66,9 +72,15 @@ export default function RegionPicker() {
           )}
         </div>
         <aside className="flex flex-[1_1_280px] flex-col self-start overflow-hidden rounded-2xl border border-line bg-white shadow-[0_8px_30px_rgba(31,26,23,0.08)]">
-          <div className="relative h-44">
-            <Photo slot={region.slug} sizes="320px" />
+          <div className="relative h-56 overflow-hidden">
+            {/* Every region's photo stays mounted, so hovering the map fades straight to it instead of waiting on a download. */}
+            {REGIONS.map((r) => (
+              <div key={r.slug} aria-hidden={r.slug !== picked} className={`absolute inset-0 transition-opacity duration-300 ${r.slug === picked ? "opacity-100" : "opacity-0"}`}>
+                <Photo slot={r.slug} sizes="(min-width: 1024px) 400px, 100vw" />
+              </div>
+            ))}
           </div>
+          <PhotoCredit slot={region.slug} className="px-7 pt-3 text-xs text-muted" />
           <div className="flex flex-1 flex-col p-7">
             <p className="eyebrow text-muted">Selected region</p>
             <h3 className="mt-2 font-display text-3xl font-semibold">{region.name}</h3>

@@ -4,6 +4,7 @@ import MapExplorer from "@/components/MapExplorer";
 import ExploreSpots from "@/components/ExploreSpots";
 import { SENECA_SPOTS } from "@/data/senecaMap";
 import Photo from "@/components/Photo";
+import PhotoCredit from "@/components/PhotoCredit";
 import AdSpot from "@/components/AdSpot";
 import SeasonStrip from "@/components/SeasonStrip";
 import Faq from "@/components/Faq";
@@ -60,6 +61,7 @@ export default async function RegionPage(props: PageProps<"/regions/[slug]">) {
           <p className="eyebrow text-riesling [text-shadow:0_1px_8px_rgba(0,0,0,0.6)]">Upstate New York wine region</p>
           <h1 className="mt-3 font-display text-5xl font-semibold md:text-7xl">{region.name}</h1>
           <p className="mt-4 max-w-xl text-lg text-white/90 md:text-xl">{c?.whyLove ?? region.tagline}</p>
+          <PhotoCredit slot={region.slug} className="mt-4 block text-xs text-white/85 [text-shadow:0_1px_6px_rgba(0,0,0,0.6)]" />
         </div>
       </section>
 
