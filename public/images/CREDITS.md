@@ -2,25 +2,26 @@
 
 List every photo used on the site: file name, photographer or source, and license.
 Only use photos we own or are licensed to use commercially.
+Envato licenses each photo per project, so register every Envato photo below to this site in the Envato account, then replace the bracketed note.
 
 | File | Source | License |
 | --- | --- | --- |
-| hero-lake.jpg | Uploaded by Colleen (stock; original file "vineyards-in-italy-at-sunset"; golden-hour graded) |
-| hero-sunset.jpg | Uploaded by Colleen (stock; "wine glass with sunset sky", mirrored) | [Confirm license] |
-| library/glass-on-post.jpg | Uploaded by Colleen (stock) | [Confirm license] |
-| library/glass-sunset-hills.jpg | Uploaded by Colleen (stock) | [Confirm license] |
-| library/glasses-nature.jpg | Uploaded by Colleen (stock) | [Confirm license] |
-| library/glasses-vineyard-view.jpg | Uploaded by Colleen (stock) | [Confirm license] |
-| library/white-wine-table.jpg | Uploaded by Colleen (stock) | [Confirm license] |
-| library/woman-vineyard.jpg | Uploaded by Colleen (stock) | [Confirm license] |
-| hero-glasses.jpg | Uploaded by Colleen (stock; "wine glasses with vineyard scenery") | [Confirm license] |
-| finger-lakes-hero.jpg | Uploaded by Colleen (stock; "white wine during sunset") | [Confirm license] |
-| library/white-wine-sunny.jpg | Uploaded by Colleen (stock) | [Confirm license] |
-| library/red-wine-firepit.jpg | Uploaded by Colleen (stock) | [Confirm license] |
+| hero-lake.jpg | Envato (original file "vineyards-in-italy-at-sunset"; golden-hour graded) | Envato subscription; [confirm license registered for this site] |
+| hero-sunset.jpg | Envato ("wine glass with sunset sky", mirrored) | Envato subscription; [confirm license registered for this site] |
+| library/glass-on-post.jpg | Envato | Envato subscription; [confirm license registered for this site] |
+| library/glass-sunset-hills.jpg | Envato | Envato subscription; [confirm license registered for this site] |
+| library/glasses-nature.jpg | Envato | Envato subscription; [confirm license registered for this site] |
+| library/glasses-vineyard-view.jpg | Envato | Envato subscription; [confirm license registered for this site] |
+| library/white-wine-table.jpg | Envato | Envato subscription; [confirm license registered for this site] |
+| library/woman-vineyard.jpg | Envato | Envato subscription; [confirm license registered for this site] |
+| hero-glasses.jpg | Envato ("wine glasses with vineyard scenery") | Envato subscription; [confirm license registered for this site] |
+| finger-lakes-hero.jpg | Envato ("white wine during sunset") | Envato subscription; [confirm license registered for this site] |
+| library/white-wine-sunny.jpg | Envato | Envato subscription; [confirm license registered for this site] |
+| library/red-wine-firepit.jpg | Envato | Envato subscription; [confirm license registered for this site] |
 | canadice-lake-fall.jpg | "Canadice Lake in the Finger Lakes" by VisitFingerLakes, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Canadice_Lake_in_the_Finger_Lakes.jpg) | CC BY-SA 3.0 (credit shown on page) |
-| library/vineyard-road-lake-sunset.jpg | Uploaded by Colleen (source unknown) | [Confirm source and license] |
-| library/watkins-glen-marina-dusk.jpg | Uploaded by Colleen (stock; "boats docked on serene lake at dusk") | [Confirm license] |
-| finger-lakes-hero-golden.jpg | watkins-glen-marina-dusk.jpg, warm sunset grade (scripts/warm-sunset.py) | [Confirm license] |
+| library/vineyard-road-lake-sunset.jpg | Envato | Envato subscription; [confirm license registered for this site] |
+| library/watkins-glen-marina-dusk.jpg | Envato ("boats docked on serene lake at dusk") | Envato subscription; [confirm license registered for this site] |
+| finger-lakes-hero-golden.jpg | watkins-glen-marina-dusk.jpg, warm sunset grade (scripts/warm-sunset.py) | Same as watkins-glen-marina-dusk.jpg |
 
 ## Photos still needed
 
