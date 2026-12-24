@@ -31,7 +31,7 @@ export const PHOTOS: Record<string, PhotoSlot> = {
   "love-beer": { alt: "Illustrated pub bar with three pints", palette: "ember", scene: "pub" },
   "love-downtowns": { alt: "Illustrated small-town main street at dusk", palette: "dusk", scene: "downtown" },
   "love-haunted": { alt: "Illustrated haunted mansion under a full moon", palette: "dusk", scene: "haunted" },
-  // Lifestyle library (uploaded by Colleen; stock, license to confirm)
+  // Lifestyle library (from Envato; see CREDITS.md for license status)
   "glass-on-post": { src: "/images/library/glass-on-post.jpg", alt: "A glass of white wine on a post beside the vines", palette: "forest" },
   "glass-sunset-hills": { src: "/images/library/glass-sunset-hills.jpg", alt: "A glass of rose raised against a sunset over the hills", palette: "dusk" },
   "glasses-nature": { src: "/images/library/glasses-nature.jpg", alt: "Glasses of red and white wine on an outdoor table", palette: "harvest" },
